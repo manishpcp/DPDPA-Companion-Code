@@ -1,7 +1,7 @@
 # DPDPA Companion Code
 
-Companion code, CLI snippets, and Terraform infrastructure-as-code extracted from the
-[DPDPA Compliance Engineering Handbook](https://github.com/manishpcp/DPDPA-Companion-Code).
+Companion code, CLI snippets, and Terraform infrastructure-as-code for the
+*DPDPA Compliance Engineering Handbook*.
 
 ## Structure
 
@@ -52,19 +52,16 @@ landing-zone/  Companion Terraform landing-zone modules (AWS)
 ## Usage
 
 ```bash
+git clone --branch main https://github.com/manishpcp/DPDPA-Companion-Code.git dpdpa-handbook-code
+cd dpdpa-handbook-code
+
 # Example: run chapter 1 readiness probe
-cd chapter-1
-chmod +x block-001.sh
-./block-001.sh
+bash chapter-1/block-002.sh
 ```
 
-All scripts are designed to run with read-only credentials in a non-production account first.
-Review and adjust region, account, and resource IDs before production use.
-
-## Source
-
-Extracted from the [DPDPA Compliance Engineering Handbook manuscript](DPDPA-Complete-Manuscript.md).
-Companion repository: https://github.com/manishpcp/DPDPA-Companion-Code.git
+Use the revision specified in your handbook edition to reproduce its examples. Review
+each script before running it and start in a non-production account. Some examples
+change AWS resources and require write permissions.
 
 ## License
 
