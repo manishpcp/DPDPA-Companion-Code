@@ -14,7 +14,7 @@ The extracts preserve the original examples except where the manifest records a 
 
 Review the Chapter 24 implementation guidance before using the Terraform project. In particular:
 
-1. Install Terraform 1.6+, AWS CLI v2, `jq`, and the tools configured by the repository (`tflint`, Checkov, OPA, Python).
+1. Install Terraform 1.10+ (required by S3 native state locking), AWS CLI v2, `jq`, and the tools configured by the repository (`tflint`, Checkov, OPA, Python).
 2. Read `terraform/env/prod.tfvars.example` and the Terraform module documentation. Supply account-specific values outside version control.
 3. Use a non-production AWS Organization and a sandbox OU for all plans and tests.
 4. Review the IAM scopes, SCP behavior, key policies, retention, Region allow-lists, workflow permissions and change approvals for your environment.
