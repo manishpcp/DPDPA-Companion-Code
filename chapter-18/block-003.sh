@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # Residency audit one-liners. Run with read-only credentials in each workload account.
 set -euo pipefail
 IFS=',' read -r -a APPROVED <<< "${APPROVED_REGIONS}"

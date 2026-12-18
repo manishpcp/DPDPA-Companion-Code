@@ -1,4 +1,4 @@
-﻿# --- Enable DynamoDB TTL on an existing table (attribute holds epoch seconds) ---
+# --- Enable DynamoDB TTL on an existing table (attribute holds epoch seconds) ---
 aws dynamodb update-time-to-live \
   --table-name "${TABLE_NAME}" \
   --time-to-live-specification "Enabled=true,AttributeName=${TTL_ATTRIBUTE:-expires_at}"

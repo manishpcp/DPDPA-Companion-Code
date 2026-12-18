@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # kk-env-check.sh - read-only readiness probes. Requires AWS CLI v2.
 set -uo pipefail
 

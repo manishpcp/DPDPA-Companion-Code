@@ -1,4 +1,4 @@
-﻿export AWS_REGION="${AWS_REGION:-ap-south-1}"
+export AWS_REGION="${AWS_REGION:-ap-south-1}"
 export BEDROCK_MODEL_ID="<your approved model or inference profile ID>"   # never hard-code
 export GUARDRAIL_ID="<guardrail identifier>"
 export GUARDRAIL_VERSION="<guardrail version>"

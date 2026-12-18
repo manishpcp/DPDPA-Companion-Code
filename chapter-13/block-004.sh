@@ -1,4 +1,4 @@
-﻿# Find consent records for a child subject (parent support case)
+# Find consent records for a child subject (parent support case)
 aws dynamodb query --table-name "${RECORDS_TABLE}" --index-name subject-index \
   --key-condition-expression "subject_id = :s" \
   --expression-attribute-values "{\":s\":{\"S\":\"${CHILD_SUBJECT_ID}\"}}"

@@ -1,4 +1,4 @@
-﻿# Describe one model card (name from list-model-cards output)
+# Describe one model card (name from list-model-cards output)
 aws sagemaker describe-model-card --model-card-name "${MODEL_CARD_NAME}" --output json
 
 # Inspect a guardrail

@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # DPDPA programme rails preflight. Prints PASS or FAIL per check.
 # Requires AWS CLI v2. Credentials come from your normal mechanism (SSO, profile, role).
 set -uo pipefail

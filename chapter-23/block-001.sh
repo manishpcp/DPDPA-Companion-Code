@@ -1,4 +1,4 @@
-﻿# ---------- Session variables (shell or CI secrets; never committed) ----------
+# ---------- Session variables (shell or CI secrets; never committed) ----------
 export AWS_REGION="${AWS_REGION:-ap-south-1}"          # Mumbai; ap-south-2 for Hyderabad
 export BEDROCK_MODEL_ID="<model-id-or-inference-profile-id>"   # supplied by config, never hardcoded in code
 export GUARDRAIL_ID="<from terraform output>"

@@ -1,4 +1,4 @@
-﻿# Inspect and redrive dead-lettered messages after fixing the cause
+# Inspect and redrive dead-lettered messages after fixing the cause
 aws sqs receive-message --queue-url "${DLQ_URL}" --max-number-of-messages 5 --attribute-names All
 aws sqs start-message-move-task --source-arn "${DLQ_ARN}" --destination-arn "${QUEUE_ARN}"
 

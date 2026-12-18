@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # DPDPA landing zone bootstrap (run once, from the Organizations management account).
 # Creates: OU skeleton, SCP policy type, trusted service access, Terraform state bucket + key,
 # backend.hcl and ou_ids.auto.tfvars.json. Idempotent. Use --dry-run to print the write commands.

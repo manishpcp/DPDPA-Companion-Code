@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # retention-audit.sh : read-only audit of lifecycle, TTL, backup and key coverage.
 set -uo pipefail
 

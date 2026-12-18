@@ -1,4 +1,4 @@
-﻿# ---------- Session variables (set in your shell or CI secrets, never in code) ----------
+# ---------- Session variables (set in your shell or CI secrets, never in code) ----------
 export AWS_REGION="${AWS_REGION:-ap-south-1}"        # Mumbai; use ap-south-2 for Hyderabad
 export EVIDENCE_BUCKET="<your-evidence-bucket>"       # output of the Terraform module
 export EVIDENCE_KMS_KEY_ID="<your-evidence-kms-key>"  # output of the Terraform module

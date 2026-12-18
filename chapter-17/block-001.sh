@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # cm_webhook_harness.sh â€” sandbox test harness for the consent webhook.
 # Usage: source your env, then ./cm_webhook_harness.sh
 set -euo pipefail

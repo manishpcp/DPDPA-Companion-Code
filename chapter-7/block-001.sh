@@ -1,4 +1,4 @@
-﻿# ---------- 0. Environment (never commit real values) ----------
+# ---------- 0. Environment (never commit real values) ----------
 export AWS_REGION="${AWS_REGION:-ap-south-1}"      # Mumbai; ap-south-2 = Hyderabad
 export NOTICE_BUCKET="$(terraform output -raw notice_bucket)"
 export EVIDENCE_BUCKET="$(terraform output -raw evidence_bucket)"

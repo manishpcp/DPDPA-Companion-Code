@@ -1,4 +1,4 @@
-﻿# messages.json
+# messages.json
 # [{"role":"user","content":[{"text":"<paste the user message here>"}]}]
 
 aws bedrock-runtime converse \

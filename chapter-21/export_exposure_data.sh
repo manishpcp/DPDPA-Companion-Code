@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # Exports the data that feeds the penalty exposure model and dashboards.
 # Requires: AWS CLI v2, jq. GNU date (on macOS use gdate or set START/END yourself).
 set -euo pipefail

@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # Evidence and framework commands. Use least-privilege roles; review outputs before sharing.
 set -euo pipefail
 

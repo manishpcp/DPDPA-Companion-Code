@@ -1,4 +1,4 @@
-﻿export AWS_REGION="${AWS_REGION:-ap-south-1}"
+export AWS_REGION="${AWS_REGION:-ap-south-1}"
 export CANDIDATES_FILE="./candidates.txt"
 export TARGETS_FILE="./erasure_targets.json"
 export DRY_RUN=true

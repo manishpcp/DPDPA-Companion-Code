@@ -1,4 +1,4 @@
-﻿# system.json:   [{"text": "<system prompt above>"}]
+# system.json:   [{"text": "<system prompt above>"}]
 # messages.json: [{"role":"user","content":[{"text":"<task + <spec> block with your spec text>"}]}]
 mkdir -p drafts
 aws bedrock-runtime converse \

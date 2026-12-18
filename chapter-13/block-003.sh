@@ -1,4 +1,4 @@
-﻿cat > flags.json <<'JSON'
+cat > flags.json <<'JSON'
 {
   "version": "1",
   "flags": {

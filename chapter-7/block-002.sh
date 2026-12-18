@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # Snapshot all current notices for audit evidence.
 # Env: NOTICE_BUCKET, EVIDENCE_BUCKET, AWS_REGION
 set -euo pipefail

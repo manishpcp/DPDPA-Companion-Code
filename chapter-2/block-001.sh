@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # Prerequisites: AWS CLI v2, credentials supplied by your normal mechanism
 # (SSO profile, assumed role, or environment variables). Nothing is hardcoded.
 set -euo pipefail

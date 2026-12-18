@@ -1,4 +1,4 @@
-﻿terraform init \
+terraform init \
   -backend-config="bucket=${TF_STATE_BUCKET}" \
   -backend-config="key=${TF_STATE_KEY}" \
   -backend-config="region=${TF_STATE_REGION}" \

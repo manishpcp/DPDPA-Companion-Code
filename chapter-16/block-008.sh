@@ -1,4 +1,4 @@
-﻿export AWS_REGION="${AWS_REGION:-ap-south-1}"
+export AWS_REGION="${AWS_REGION:-ap-south-1}"
 export BEDROCK_MODEL_ID="<your approved model or inference profile ID>"   # never hard-code in scripts
 export GUARDRAIL_ID="<from terraform output guardrail_id>"
 export GUARDRAIL_VERSION="DRAFT"        # use a numbered version in production

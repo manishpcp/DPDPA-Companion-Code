@@ -1,4 +1,4 @@
-﻿# Who is invoking models (principals and Regions)? EDS_ID = CloudTrail Lake event data store
+# Who is invoking models (principals and Regions)? EDS_ID = CloudTrail Lake event data store
 aws cloudtrail start-query --region "$AWS_REGION" --query-statement \
  "SELECT userIdentity.arn, awsRegion, eventName, count(*) AS calls FROM ${EDS_ID} \
   WHERE eventSource = 'bedrock.amazonaws.com' AND eventTime > '2027-05-01 00:00:00' \

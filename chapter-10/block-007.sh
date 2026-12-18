@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # evidence_runbook.sh - preserve evidence for a suspected exposed-bucket incident.
 # Run from an incident-response role. Preserve first, contain second.
 set -euo pipefail

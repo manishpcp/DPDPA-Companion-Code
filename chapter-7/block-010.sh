@@ -1,4 +1,4 @@
-﻿# Compare the previous published version with the proposed change; fail the build on material change
+# Compare the previous published version with the proposed change; fail the build on material change
 python notice_diff.py diff \
   --old "s3://${NOTICE_BUCKET}/notices/mkt_whatsapp/en/notice.json?versionId=${PREVIOUS_VERSION_ID}" \
   --new ./notices/mkt_whatsapp/en/notice.json

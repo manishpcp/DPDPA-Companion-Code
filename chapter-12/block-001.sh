@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # Prereqs: AWS CLI v2, jq, curl, terraform >= 1.5, python3 with boto3.
 set -euo pipefail
 

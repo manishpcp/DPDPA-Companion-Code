@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # sdf_evidence_export.sh â€” collects SDF audit evidence into a dated bundle.
 # Requires: AWS CLI v2, jq. Credentials via your normal profile / SSO session.
 set -euo pipefail

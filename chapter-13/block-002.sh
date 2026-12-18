@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # child_audience_check.sh - verify minors are excluded from ad-audience exports.
 set -euo pipefail
 

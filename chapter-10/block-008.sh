@@ -1,4 +1,4 @@
-﻿# Raise a manual breach report into the pipeline (any employee can be given this via a form or CLI)
+# Raise a manual breach report into the pipeline (any employee can be given this via a form or CLI)
 aws events put-events --entries "[{\"Source\":\"custom.privacy\",\"DetailType\":\"PersonalDataBreachReport\",\"Detail\":\"{\\\"title\\\":\\\"Suspected exposed bucket\\\",\\\"severity\\\":\\\"HIGH\\\",\\\"awareness_time\\\":\\\"${AWARENESS_ISO}\\\"}\"}]"
 
 # Credential leak: deactivate a key and revoke older role sessions

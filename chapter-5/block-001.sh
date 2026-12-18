@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # dpdpa-discovery.sh : enable Macie, create Indian-ID custom identifiers, run a discovery job.
 set -euo pipefail
 

@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # Prereqs: AWS CLI v2, jq, zip, GNU date (on macOS use gdate), python3 with boto3.
 set -euo pipefail
 

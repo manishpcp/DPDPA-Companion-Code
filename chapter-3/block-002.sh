@@ -1,4 +1,4 @@
-﻿#!/usr/bin/env bash
+#!/usr/bin/env bash
 # kk-auditmanager-check.sh - list Audit Manager and Config state for the register.
 set -uo pipefail
 

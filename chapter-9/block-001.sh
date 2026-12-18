@@ -1,21 +1,52 @@
-﻿# ---------- 0. Environment ----------
+# ---------- 0. Environment ----------
 export AWS_REGION="${AWS_REGION:-ap-south-1}"
-export ACCOUNT_ID="$(aws sts get-caller-identity --query Account --output text)"
+ACCOUNT_ID="$(aws sts get-caller-identity --query Account --output text)" || exit 1
+export ACCOUNT_ID
 echo "Checking account ${ACCOUNT_ID} in ${AWS_REGION}"
 
 # ---------- 1. Identity: root, MFA and keys ----------
 aws iam get-account-summary \
   --query 'SummaryMap.{RootMFA:AccountMFAEnabled,RootKeysPresent:AccountAccessKeysPresent,Users:Users}'
 
-aws iam generate-credential-report > /dev/null
-sleep 5
-aws iam get-credential-report --query Content --output text | base64 -d > /tmp/cred-report.csv
+check_credential_report() (
+  set -o pipefail
+  umask 077
 
-# Console users without MFA
-awk -F, 'NR>1 && $4=="true" && $8=="false" {print "NO_MFA:", $1}' /tmp/cred-report.csv
-# Active access keys (review age with the last-rotated columns)
-awk -F, 'NR>1 && ($9=="true" || $14=="true") {print "ACTIVE_KEY:", $1, $10, $15}' /tmp/cred-report.csv
-shred -u /tmp/cred-report.csv
+  local report_file report_state attempt
+  report_file=$(mktemp) || return 1
+  trap 'rm -f -- "$report_file"' EXIT
+
+  for ((attempt = 1; attempt <= 15; attempt++)); do
+    report_state=$(aws iam generate-credential-report --query State --output text) || return 1
+    case "$report_state" in
+      COMPLETE) break ;;
+      STARTED|INPROGRESS)
+        if (( attempt < 15 )); then sleep 2; fi
+        ;;
+      *)
+        printf 'Unexpected IAM credential report state: %s\n' "$report_state" >&2
+        return 1
+        ;;
+    esac
+  done
+
+  if [[ "$report_state" != COMPLETE ]]; then
+    printf 'IAM credential report did not complete after 15 attempts.\n' >&2
+    return 1
+  fi
+
+  aws iam get-credential-report --query Content --output text \
+    | base64 -d > "$report_file" || return 1
+
+  # Console users without MFA and users with active access keys.
+  awk -F, '
+    NR == 1 && $1 != "user" { exit 1 }
+    NR > 1 && $4 == "true" && $8 == "false" { print "NO_MFA:", $1 }
+    NR > 1 && ($9 == "true" || $14 == "true") { print "ACTIVE_KEY:", $1, $10, $15 }
+    END { if (NR == 0) exit 1 }
+  ' "$report_file"
+)
+check_credential_report || exit 1
 
 # Policies granting full administrator access that are attached to users or roles
 aws iam list-entities-for-policy --policy-arn "arn:aws:iam::aws:policy/AdministratorAccess" \
