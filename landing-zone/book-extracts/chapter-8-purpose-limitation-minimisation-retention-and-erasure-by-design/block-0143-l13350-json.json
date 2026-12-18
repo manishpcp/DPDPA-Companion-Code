@@ -1,0 +1,15 @@
+{
+  "purpose_brief": {
+    "purpose": "Handling customer support requests",
+    "data_categories": ["name", "phone", "chat transcript free text", "order reference"],
+    "stores": ["S3 support-exports prefix", "relational tickets table"],
+    "risk_tier": 3,
+    "current_retention": "UNASSIGNED"
+  },
+  "legal_pack": [
+    {"id": "L-014", "source": "Legal's note on consumer grievance record-keeping (illustrative)",
+     "excerpt": "Grievance records are to be kept for [N] months after closure. (fictional wording)"},
+    {"id": "L-021", "source": "Legal's note on limitation periods (illustrative)",
+     "excerpt": "Claims relating to a transaction may be raised within [M] years. (fictional wording)"}
+  ]
+}

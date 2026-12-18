@@ -1,0 +1,10 @@
+Below is a mapping table from consent artefact fields to our consent ledger fields. For each
+artefact field, say whether the mapping loses information needed to prove notice and consent
+later. Do NOT suggest changes to the ledger schema. Suggest only changes to the adapter.
+Return JSON: [{"artefact_field":"","information_lost":true,"why":"","adapter_change":""}].
+Say "UNSURE" when the table does not give enough detail.
+
+MAPPING TABLE:
+<<<
+{{MAPPING_TABLE_TEXT}}
+>>>

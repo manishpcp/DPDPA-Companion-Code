@@ -1,0 +1,81 @@
+﻿# crosswalk.yaml: single source of truth. Views are generated, never edited by hand.
+# Every legal reference below is a placeholder to be verified against the official text.
+regimes:
+  - {id: dpdpa,        name: DPDP Act 2023 and Rules 2025,        jurisdiction: IN}
+  - {id: it_certin,    name: IT Act 2000 and CERT-In Directions,  jurisdiction: IN}
+  - {id: rbi,          name: RBI directions (payments, KYC),      jurisdiction: IN}
+  - {id: gdpr,         name: GDPR,                                jurisdiction: EU}
+  - {id: sg_pdpa,      name: Singapore PDPA,                      jurisdiction: SG}
+
+obligations:
+  - {id: OBL-DPDPA-BRCH, regime: dpdpa,     ref: "s.8(6); breach Rule", summary: Intimate the Board and affected Data Principals of a personal data breach, verified: false}
+  - {id: OBL-DPDPA-ERSR, regime: dpdpa,     ref: "s.8(7); retention Rule", summary: Erase personal data when the purpose is served unless retention is required by law, verified: false}
+  - {id: OBL-DPDPA-XFER, regime: dpdpa,     ref: "s.16; transfer Rule", summary: Do not transfer to restricted countries; meet any orders on foreign-State access, verified: false}
+  - {id: OBL-CERT-6H,    regime: it_certin, ref: "CERT-In Directions 28 Apr 2022", summary: Report specified cyber incidents within 6 hours of noticing, verified: false}
+  - {id: OBL-CERT-LOGS,  regime: it_certin, ref: "CERT-In Directions 28 Apr 2022", summary: Retain ICT logs for a rolling 180 days within Indian jurisdiction, verified: false}
+  - {id: OBL-CERT-NTP,   regime: it_certin, ref: "CERT-In Directions 28 Apr 2022", summary: Synchronise clocks to NIC or NPL traceable time sources, verified: false}
+  - {id: OBL-RBI-PAYD,   regime: rbi,       ref: "Payment data storage directive 2018", summary: Store payment system data only in India, verified: false}
+  - {id: OBL-RBI-KYCR,   regime: rbi,       ref: "KYC Master Direction", summary: Retain KYC records for the prescribed period after relationship ends, verified: false}
+  - {id: OBL-GDPR-33,    regime: gdpr,      ref: "Art. 33", summary: Notify the supervisory authority within 72 hours where feasible, verified: true, verified_by: counsel-eu, verified_on: 2026-11-15}
+  - {id: OBL-GDPR-17,    regime: gdpr,      ref: "Art. 17", summary: Erase on request subject to legal-obligation exceptions, verified: true, verified_by: counsel-eu, verified_on: 2026-11-15}
+  - {id: OBL-PDPA-BRCH,  regime: sg_pdpa,   ref: "Part 6A", summary: Notify the PDPC within 3 calendar days of assessing a breach as notifiable, verified: false}
+  - {id: OBL-PDPA-RET,   regime: sg_pdpa,   ref: "Retention limitation obligation", summary: Cease to retain personal data when no longer needed for legal or business purposes, verified: false}
+
+controls:
+  - id: UCL-IR-01
+    title: Unified incident triage, clock and notification workflow
+    domain: IR
+    owner: CISO
+    satisfies: [OBL-DPDPA-BRCH, OBL-CERT-6H, OBL-GDPR-33, OBL-PDPA-BRCH]
+    frameworks:
+      iso27001_2022: ["5.24", "5.25", "5.26", "5.28"]
+      iso27701_2019: ["6.13.1.1", "6.13.1.5"]
+      soc2: ["CC7.3", "CC7.4", "P6.6"]
+      nist_csf_2: ["RS.MA", "RS.CO", "DE.AE"]
+    parameters:
+      - name: first_external_report_hours
+        strictest: min
+        values: {it_certin: 6, gdpr: 72, sg_pdpa: 72}
+  - id: UCL-LOG-01
+    title: Central logging with 180-day retention and synchronised time
+    domain: LOG
+    owner: CISO
+    satisfies: [OBL-CERT-LOGS, OBL-CERT-NTP]
+    frameworks:
+      iso27001_2022: ["8.15", "8.16", "8.17"]
+      iso27701_2019: ["6.9.4.1"]
+      soc2: ["CC7.2"]
+      nist_csf_2: ["DE.CM", "PR.PS"]
+    parameters:
+      - name: minimum_log_retention_days
+        strictest: max
+        values: {it_certin: 180}
+  - id: UCL-RET-01
+    title: Retention schedule, legal holds and erasure
+    domain: MIN
+    owner: DPO
+    satisfies: [OBL-DPDPA-ERSR, OBL-RBI-KYCR, OBL-GDPR-17, OBL-PDPA-RET]
+    frameworks:
+      iso27001_2022: ["5.33", "8.10"]
+      iso27701_2019: ["7.4.5", "7.4.7", "7.4.8"]
+      soc2: ["P4.2", "P4.3"]
+      nist_csf_2: ["PR.DS"]
+  - id: UCL-TRF-01
+    title: Transfer register, residency guardrails and assessments
+    domain: TRF
+    owner: DPO
+    satisfies: [OBL-DPDPA-XFER, OBL-RBI-PAYD]
+    frameworks:
+      iso27001_2022: ["5.14", "5.31", "5.34"]
+      iso27701_2019: ["7.5.1", "7.5.2", "7.5.3"]
+      soc2: ["CC9.2", "P6.1"]
+      nist_csf_2: ["GV.SC", "PR.DS"]
+
+interpretations:
+  - id: IR-007
+    question: Wallet KYC records vs DPDPA erasure after account closure
+    regimes: [dpdpa, rbi]
+    decision: Retain for the statutory period only, segregate, no secondary use, erase at expiry
+    approver: DPO and General Counsel
+    review_by: 2027-06-01
+    status: active

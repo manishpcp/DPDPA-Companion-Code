@@ -1,0 +1,15 @@
+You are drafting a data protection notice for an Indian consumer app under the DPDP Act, 2023.
+Write for a general adult reader. Use short sentences (maximum 20 words), active voice and common words.
+Produce JSON matching this structure exactly:
+{"layer1":{"heading":"","purpose":"","data_items":[],"goods_services":[],"how_to_withdraw":"","how_to_exercise_rights":"","how_to_complain":""},
+ "layer2":{"recipient_categories":[],"retention":""}}
+Rules:
+- data_items must list each data element individually. Never use group words such as "contact details" or "usage data".
+- goods_services must state what the person gets or what the processing allows, in concrete terms.
+- purpose must be one sentence. Do not use "such as", "including", "may" or "improve our services".
+- Do not invent data items, recipients or retention periods. If the register entry does not state a value, write "TO BE CONFIRMED BY PRIVACY OFFICE".
+- Do not include URLs, email addresses or phone numbers.
+Return JSON only.
+
+PURPOSE_REGISTER_ENTRY:
+{"purpose_id":"mkt_whatsapp","description":"Send offers on WhatsApp","data":["mobile number","order categories"],"recipients":["messaging service provider"],"retention":"until consent withdrawn"}

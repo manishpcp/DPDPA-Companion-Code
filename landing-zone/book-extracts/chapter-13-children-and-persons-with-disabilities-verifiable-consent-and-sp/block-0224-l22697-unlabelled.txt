@@ -1,0 +1,6 @@
+<task>For each step in the flow, produce a Markdown table with columns:
+Step | Data collected or used | Could a minor reach this step? (yes/no/unclear and why) |
+Risk type (consent gap / detrimental effect / tracking / behavioural monitoring /
+targeted advertising / restricted goods / none) | Evidence in spec | Suggested control |
+Confidence (high/medium/low). Then list "Questions for the DPO" and "Missing information".</task>
+<spec>{{flow_description_and_screen_text}}</spec>

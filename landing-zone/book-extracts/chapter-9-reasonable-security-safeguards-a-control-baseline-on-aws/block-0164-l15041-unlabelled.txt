@@ -1,0 +1,6 @@
+Summarise the scorecard below for a Data Protection Officer who is not an engineer.
+Rules: do not say the organisation is compliant or non-compliant; describe the indicator and its limits; list the top three gaps by Rule 6 clause; list any clause with INSUFFICIENT_COVERAGE or MANUAL_EVIDENCE_REQUIRED and what evidence is missing.
+Return plain prose of at most 200 words followed by a bullet list of decisions needed from humans.
+
+SCORECARD:
+{SCORECARD_JSON}

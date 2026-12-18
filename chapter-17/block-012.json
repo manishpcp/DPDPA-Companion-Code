@@ -1,0 +1,14 @@
+﻿[
+  {"id":"TC-004","category":"ordering","title":"Withdrawal v2 arrives before grant v1",
+   "preconditions":"No state for the artefact",
+   "steps":["POST withdrawal version 2","POST grant version 1 with a new event_id"],
+   "expected":"Both accepted with 202; final state is WITHDRAWN; the grant is logged as stale",
+   "assumption":false,"question_for_cm":"","spec_reference":"Ordering is not guaranteed"},
+  {"id":"TC-011","category":"withdrawal","title":"Partial withdrawal of one of two purposes",
+   "preconditions":"Artefact active for two purposes",
+   "steps":["POST withdrawal with one purpose_code"],
+   "expected":"Only the named purpose is ceased; the other purpose remains active",
+   "assumption":true,
+   "question_for_cm":"Does the artefact remain at the same version, and is the remaining purpose list echoed back?",
+   "spec_reference":"WITHDRAWN may include purpose_codes"}
+]

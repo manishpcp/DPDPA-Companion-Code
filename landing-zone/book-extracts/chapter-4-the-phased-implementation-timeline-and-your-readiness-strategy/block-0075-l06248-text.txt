@@ -1,0 +1,5 @@
+AS_OF: {as_of}
+BUFFER_DAYS: {buffer_days}
+PHASES (read-only): {phases_json}
+CONSTRAINTS: {constraints_json}
+REGISTER: {register_json}

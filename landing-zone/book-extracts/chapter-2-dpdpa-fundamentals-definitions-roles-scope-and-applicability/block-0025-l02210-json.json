@@ -1,0 +1,17 @@
+{
+  "tags": {
+    "dp_role": {
+      "tag_key": { "@@assign": "dp_role" },
+      "tag_value": { "@@assign": ["fiduciary", "joint_fiduciary", "processor", "not_in_scope"] }
+    },
+    "dp_data_class": {
+      "tag_key": { "@@assign": "dp_data_class" },
+      "tag_value": {
+        "@@assign": [
+          "personal_basic", "personal_financial", "personal_location",
+          "personal_children", "personal_credentials", "pseudonymised", "non_personal"
+        ]
+      }
+    }
+  }
+}

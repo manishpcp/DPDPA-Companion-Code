@@ -1,0 +1,4 @@
+.
+├── main.tf          # this file
+└── src/
+    └── consent_webhook.py   # from Section 6.3

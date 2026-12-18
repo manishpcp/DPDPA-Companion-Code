@@ -1,0 +1,14 @@
+- id: IR-007
+  question: Wallet KYC records vs DPDPA erasure after account closure
+  regimes_involved: [dpdpa, rbi_kyc, pmla]
+  options_considered:
+    - erase at closure
+    - retain for statutory KYC period, restrict processing, then erase
+  decision: Retain KYC records for the statutory period only; segregate; no marketing or analytics use; erase at expiry
+  rationale: s.8(7) retention where necessary for compliance with law; sectoral record-keeping mandates
+  counsel_opinion_ref: <reference>
+  approver: DPO + General Counsel
+  decided_on: 2026-12-01
+  review_triggers: [new RBI direction, DPB guidance, court ruling]
+  review_by: 2027-06-01
+  status: active

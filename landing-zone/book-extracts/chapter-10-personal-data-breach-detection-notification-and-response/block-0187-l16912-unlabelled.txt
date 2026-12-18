@@ -1,0 +1,4 @@
+<task>Draft sections B (broad facts), C (mitigation) and E (recurrence prevention) of the Board
+detailed report using the facts file. Each paragraph must end with a bracketed evidence
+reference like [E-14]. Flag anything you could not support with an evidence reference.</task>
+<facts>{{approved_facts_file}}</facts>

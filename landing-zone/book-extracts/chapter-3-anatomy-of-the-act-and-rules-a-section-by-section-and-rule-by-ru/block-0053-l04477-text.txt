@@ -1,0 +1,4 @@
+Provision: Rule 9 (paraphrased test excerpt). A Data Fiduciary shall prominently
+publish on its website or app the business contact information of the Data
+Protection Officer, or of the person able to answer Data Principals' questions,
+and include it in every response to a rights communication.

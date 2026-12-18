@@ -1,0 +1,161 @@
+﻿metadata:
+  title: KiranaKart DPDPA Obligations Register
+  version: "0.1.0"
+  baseline: "Act and Rules text baseline retrieved 2026-12-05 (see EVD-040)"
+  generated_for: "Board and audit use"
+
+parameters:            # reported values; verify and update on amendment
+  breach_board_report_hours: 72
+  min_log_retention_days: 365
+  grievance_response_days: 90
+
+obligations:
+  - id: OBL-001
+    title: Accountability and scope
+    domain: Governance
+    source: "s.3; s.8(1)"
+    statement: Maintain accountability and scope for all in-scope processing, including by Processors.
+    binds: Data Fiduciary
+    owner: Privacy
+    control_ids: [CTL-001]
+    evidence_ids: [EVD-001]
+    review_frequency: quarterly
+    chapter: 3
+    status: operating
+    verify: true
+    last_reviewed: "2026-12-05"
+
+  - id: OBL-004
+    title: Valid consent
+    domain: Notice and Consent
+    source: "s.6; Rule 3"
+    statement: Obtain valid, purpose-specific consent by clear affirmative action.
+    binds: Data Fiduciary
+    owner: Engineering
+    control_ids: [CTL-004a, CTL-004b]
+    evidence_ids: [EVD-004a, EVD-004b]
+    review_frequency: monthly
+    chapter: 5
+    status: gap
+    verify: true
+
+  - id: OBL-005
+    title: Withdrawal of consent
+    domain: Notice and Consent
+    source: "s.6; Rule 3"
+    statement: Allow withdrawal as easily as giving; stop dependent processing.
+    binds: Data Fiduciary
+    owner: Engineering
+    control_ids: [CTL-005]
+    evidence_ids: [EVD-006]
+    review_frequency: monthly
+    chapter: 5
+    status: gap
+    verify: true
+
+  - id: OBL-011
+    title: Encryption of personal data at rest
+    domain: Security Safeguards
+    source: "s.8(5); Rule 6"
+    statement: Protect personal data with encryption, obfuscation, masking or virtual tokens.
+    binds: Data Fiduciary
+    owner: Security
+    control_ids: [CTL-011]
+    evidence_ids: [EVD-002, EVD-012]
+    review_frequency: monthly
+    chapter: 10
+    status: in-progress
+    verify: true
+    audit_manager:
+      config_rule: RDS_STORAGE_ENCRYPTED
+
+  - id: OBL-012
+    title: Public access prohibited on storage
+    domain: Security Safeguards
+    source: "Rule 6"
+    statement: Control access to computer resources handling personal data.
+    binds: Data Fiduciary
+    owner: Security
+    control_ids: [CTL-012]
+    evidence_ids: [EVD-013]
+    review_frequency: quarterly
+    chapter: 10
+    status: in-progress
+    verify: true
+    audit_manager:
+      config_rule: S3_BUCKET_LEVEL_PUBLIC_ACCESS_PROHIBITED
+
+  - id: OBL-013
+    title: Audit logging enabled and validated
+    domain: Security Safeguards
+    source: "Rule 6"
+    statement: Log, monitor and review access to detect unauthorised access.
+    binds: Data Fiduciary
+    owner: Security
+    control_ids: [CTL-013]
+    evidence_ids: [EVD-014]
+    review_frequency: monthly
+    chapter: 10
+    status: operating
+    verify: true
+    last_reviewed: "2026-11-20"
+    audit_manager:
+      config_rule: MULTI_REGION_CLOUD_TRAIL_ENABLED
+
+  - id: OBL-015
+    title: Log retention
+    domain: Security Safeguards
+    source: "Rule 6; Rule 8"
+    statement: Retain logs and associated data for the minimum period the Rules specify.
+    binds: Data Fiduciary
+    owner: Security
+    control_ids: [CTL-015]
+    evidence_ids: [EVD-016]
+    review_frequency: quarterly
+    chapter: 12
+    status: gap
+    verify: true
+    audit_manager:
+      config_rule: CW_LOGGROUP_RETENTION_PERIOD_CHECK
+
+  - id: OBL-016
+    title: Processor contracts and register
+    domain: Vendors
+    source: "s.8(2); Rule 6"
+    statement: Engage Processors only under valid contracts requiring safeguards.
+    binds: Data Fiduciary
+    owner: Procurement
+    control_ids: [CTL-016]
+    evidence_ids: [EVD-017]
+    review_frequency: annual
+    chapter: 13
+    status: gap
+    verify: true
+
+  - id: OBL-017
+    title: Breach intimation
+    domain: Breach
+    source: "s.8(6); Rule 7"
+    statement: Detect personal data breaches and intimate the Board and each affected Principal.
+    binds: Data Fiduciary
+    owner: Security
+    control_ids: [CTL-017]
+    evidence_ids: [EVD-018]
+    review_frequency: semi-annual
+    chapter: 11
+    status: in-progress
+    verify: true
+
+  - id: OBL-019
+    title: Erasure
+    domain: Retention and Erasure
+    source: "s.8(7); Rule 8"
+    statement: Erase on withdrawal or when the purpose is served, unless law requires retention.
+    binds: Data Fiduciary
+    owner: Engineering
+    control_ids: [CTL-019]
+    evidence_ids: [EVD-020]
+    review_frequency: monthly
+    chapter: 12
+    status: gap
+    verify: true

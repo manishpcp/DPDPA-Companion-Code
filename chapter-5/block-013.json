@@ -1,0 +1,23 @@
+﻿{
+  "activity_name": "Nightly attribution feed to marketing analytics",
+  "description": "Daily export of customer phone number with order time, basket value and campaign code, apparently used to attribute orders to marketing campaigns.",
+  "proposed_purposes": ["Measuring the effectiveness of marketing campaigns"],
+  "data_subjects_likely": ["Customers who placed orders"],
+  "data_categories": ["Phone number", "Order timestamp", "Order value", "Campaign identifier"],
+  "risk_tier_rationale": "Phone number is a direct contact identifier combined with purchase behaviour; Tier 3 on current indicators.",
+  "lawful_ground_suggestion": {
+    "type": "UNKNOWN",
+    "to_confirm": ["Whether the notice and consent text cover marketing attribution", "Whether sharing with an external party is disclosed"]
+  },
+  "retention_suggestion": {"value": "UNKNOWN", "basis": "No retention tag present; owner to propose period tied to purpose"},
+  "recipients_likely": ["External attribution or analytics provider (to be confirmed)"],
+  "cross_border_indicators": ["Export naming suggests delivery to an external system; hosting location unknown"],
+  "children_indicator": {"flag": "none", "reason": "No date-of-birth or age columns in this brief; customer base may still include minors"},
+  "security_observations": ["Confirm encryption, access logging and transfer method for the export"],
+  "open_questions_for_owner": [
+    "Who requested this export and when?",
+    "Which vendor receives it and under what contract?",
+    "Is the phone number necessary for attribution, or would a keyed token suffice?"
+  ],
+  "confidence": "medium"
+}

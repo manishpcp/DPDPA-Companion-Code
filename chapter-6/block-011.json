@@ -1,0 +1,8 @@
+﻿{
+  "heading": "Offers on WhatsApp",
+  "summary": "We will send you offers on WhatsApp based on what you usually order.",
+  "data_items": ["Your mobile number", "The categories of products you order"],
+  "uses": ["Send you discount and offer messages on WhatsApp"],
+  "refusal_effect": "If you say no, you can still order and pay as usual.",
+  "withdrawal_line": "You can stop these messages any time in Settings â†’ Privacy, or at {WITHDRAW_LINK}."
+}

@@ -1,0 +1,1 @@
+[ENTITY_NAME]: A security incident may have affected your [DATA_ITEM_SHORT]. Details and steps to protect yourself: [SHORT_LINK]. Help: [PHONE].

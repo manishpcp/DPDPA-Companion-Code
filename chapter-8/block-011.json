@@ -1,0 +1,57 @@
+﻿{
+  "Comment": "Inactive-user erasure: select, notify, wait, recheck, approve, erase, verify",
+  "StartAt": "SelectCandidates",
+  "States": {
+    "SelectCandidates": {
+      "Type": "Task",
+      "Resource": "${select_candidates_lambda_arn}",
+      "ResultPath": "$.selection",
+      "Next": "SendNotices"
+    },
+    "SendNotices": {
+      "Type": "Task",
+      "Resource": "${send_notices_lambda_arn}",
+      "ResultPath": "$.notices",
+      "Next": "WaitForNoticeWindow"
+    },
+    "WaitForNoticeWindow": {
+      "Type": "Wait",
+      "SecondsPath": "$.notice_wait_seconds",
+      "Next": "RecheckEligibility"
+    },
+    "RecheckEligibility": {
+      "Type": "Task",
+      "Resource": "${recheck_lambda_arn}",
+      "ResultPath": "$.eligible",
+      "Next": "HumanApproval"
+    },
+    "HumanApproval": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::sqs:sendMessage.waitForTaskToken",
+      "Parameters": {
+        "QueueUrl": "${approval_queue_url}",
+        "MessageBody": {
+          "task_token.$": "$$.Task.Token",
+          "batch_size.$": "$.eligible.count",
+          "run_note": "Review dry-run counts before approving"
+        }
+      },
+      "TimeoutSeconds": 259200,
+      "ResultPath": "$.approval",
+      "Next": "RunErasure"
+    },
+    "RunErasure": {
+      "Type": "Task",
+      "Resource": "${erasure_task_arn}",
+      "ResultPath": "$.erasure",
+      "Retry": [{ "ErrorEquals": ["States.TaskFailed"], "IntervalSeconds": 60, "MaxAttempts": 2, "BackoffRate": 2.0 }],
+      "Next": "VerifyErasure"
+    },
+    "VerifyErasure": {
+      "Type": "Task",
+      "Resource": "${verify_lambda_arn}",
+      "ResultPath": "$.verification",
+      "End": true
+    }
+  }
+}

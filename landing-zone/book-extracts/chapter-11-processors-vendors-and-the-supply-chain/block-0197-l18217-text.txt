@@ -1,0 +1,8 @@
+Checklist item: Processor notifies the Fiduciary of a personal data breach within {HOURS} hours,
+with the information needed for Rule 7 intimation.
+Return JSON: {"item": str, "status": "MET|PARTIAL|NOT_FOUND", "clause_ref": str,
+"quote": str, "qualifiers": [str], "external_references": [str], "notes": str}
+Agreement text:
+<agreement>
+{DPA_TEXT}
+</agreement>

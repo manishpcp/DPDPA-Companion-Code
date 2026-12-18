@@ -1,0 +1,95 @@
+﻿programme:
+  name: KiranaKart DPDPA Readiness Programme
+  owner: privacy-office
+  buffer_days: 21              # safety margin before a phase date
+  overlap_tolerance_days: 14   # default allowed overlap with a dependency
+  behind_tolerance_pct: 20     # flag a wave if progress lags elapsed time by more than this
+
+# Dates are planning dates derived from G.S.R. 843(E). Confirm each against the
+# official notification, then set verified_on. The report warns until you do.
+phases:
+  - id: P1
+    name: Board constitution and enabling Rules
+    date: 2025-11-13
+    rules: "Rules 1, 2, 17-21"
+    verified_on: null
+  - id: P2
+    name: Consent manager framework
+    date: 2026-11-13
+    rules: "Rule 4"
+    verified_on: null
+  - id: P3
+    name: Main compliance phase
+    date: 2027-05-13
+    rules: "Rules 3, 5-16, 22, 23"
+    verified_on: null
+
+waves:
+  - id: W0
+    name: Governance
+    start: 2026-12-07
+    end: 2026-12-24
+    target_phase: P3
+    owner: executive-sponsor
+    effort_weeks: 6
+    percent_complete: 0
+    depends_on: []
+    deliverables: [charter, RACI, programme account, roadmap file]
+
+  - id: W1
+    name: Discovery
+    start: 2026-12-14
+    end: 2027-02-12
+    target_phase: P3
+    owner: privacy-lead
+    effort_weeks: 40
+    percent_complete: 0
+    depends_on: [W0]
+    deliverables: [activity register, role register, data flows, vendor inventory, tag policy]
+
+  - id: W2
+    name: Consent and notice
+    start: 2027-01-11
+    end: 2027-03-26
+    target_phase: P3
+    owner: product-and-legal
+    effort_weeks: 55
+    percent_complete: 0
+    depends_on: [W1]
+    overlap_ok_days: 35
+    deliverables: [purpose register, notices, consent ledger, children flows, legacy notice plan]
+
+  - id: W3
+    name: Security and breach
+    start: 2027-01-18
+    end: 2027-03-26
+    target_phase: P3
+    owner: ciso
+    effort_weeks: 55
+    percent_complete: 0
+    depends_on: [W1]
+    overlap_ok_days: 35
+    deliverables: [control mapping, logging baseline, breach runbook, tabletop]
+
+  - id: W4
+    name: Vendors and rights
+    start: 2027-02-01
+    end: 2027-04-16
+    target_phase: P3
+    owner: procurement-and-legal
+    effort_weeks: 55
+    percent_complete: 0
+    depends_on: [W1]
+    deliverables: [vendor agreements, rights portal, retention schedule, erasure jobs]
+
+  - id: W5
+    name: Assurance
+    start: 2027-03-29
+    end: 2027-04-30
+    target_phase: P3
+    owner: internal-audit
+    effort_weeks: 20
+    percent_complete: 0
+    depends_on: [W2, W3, W4]
+    overlap_ok_days: 21
+    deliverables: [internal audit, mock inquiry, readiness attestation, evidence pack]

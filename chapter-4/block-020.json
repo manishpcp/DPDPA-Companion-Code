@@ -1,0 +1,22 @@
+﻿{
+  "activity_priority": [
+    {"activity_id": "PA-007", "priority_score": 62.5, "long_lead": true, "wave": "W2",
+     "rationale": "Highest exposure and gap. Children's flows need product and engineering changes, so start in January. Depends on W1 role confirmation."},
+    {"activity_id": "PA-014", "priority_score": 36.0, "long_lead": true, "wave": "W4",
+     "rationale": "Contract renegotiation has a third-party lead time. The March renewal creates a hard date. Start vendor triage in W1."},
+    {"activity_id": "PA-019", "priority_score": 28.8, "long_lead": false, "wave": "W4",
+     "rationale": "Financial data with a pending role annex. Role annex can run in parallel with W1."}
+  ],
+  "assumptions": [
+    "Teen-linked ordering will remain available. If it is restricted, PA-007 effort drops.",
+    "Capacity of 12 FTE is available from January."
+  ],
+  "risks": [
+    "InsightLoom renewal date leaves little time if negotiation starts after February.",
+    "W2 and W3 compete for the same platform engineers in February."
+  ],
+  "human_decisions": [
+    "Restrict or redesign teen-linked ordering?",
+    "Accept a partial vendor remediation for Day 1?"
+  ]
+}

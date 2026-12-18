@@ -1,0 +1,4 @@
+{"findings":[{"path":"layer1.how_to_withdraw","category":"OBLIGATION_SOFTENED",
+"original":"You can stop these messages at any time.",
+"back_translation":"You can reduce these messages at any time.",
+"severity":"HIGH"}],"overall":"NEEDS_REVIEW"}

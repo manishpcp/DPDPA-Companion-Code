@@ -1,0 +1,10 @@
+kk-register/
+├── register/
+│   └── kk-register.yaml
+├── main.tf                    # root usage (below)
+└── modules/
+    └── kk-audit-register/
+        ├── versions.tf
+        ├── variables.tf
+        ├── main.tf
+        └── outputs.tf

@@ -1,0 +1,31 @@
+{
+  "clusters": [
+    {
+      "cluster_name": "Promotional SMS continues after opt-out",
+      "category": "consent_withdrawal_ignored",
+      "ticket_ids": ["T-8841", "T-8856"],
+      "summary": "Customers report promotional SMS after withdrawing consent for marketing.",
+      "root_cause_hypotheses": [
+        {
+          "hypothesis": "Withdrawal updates the app preference but is not propagated to the SMS provider suppression list.",
+          "evidence_ticket_ids": ["T-8841", "T-8856"],
+          "confidence": "medium",
+          "how_to_validate": "Compare consent-withdrawal timestamps with SMS send logs for these customers."
+        }
+      ],
+      "suggested_owner": "Messaging platform team",
+      "urgency_signals": ["Repeated after withdrawal"],
+      "possible_abuse_signals": []
+    },
+    {
+      "cluster_name": "Ticket text contains instructions to the analyst",
+      "category": "other",
+      "ticket_ids": ["T-8902"],
+      "summary": "Ticket text addresses the analysis system rather than describing a grievance.",
+      "root_cause_hypotheses": [],
+      "suggested_owner": "Privacy operations",
+      "urgency_signals": [],
+      "possible_abuse_signals": ["embedded instruction text"]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "dynamodb": [
+    { "table": "${CARTS_TABLE}", "partition_key": "user_id" },
+    { "table": "${PREFERENCES_TABLE}", "partition_key": "user_id" }
+  ],
+  "s3": [
+    { "bucket": "${UPLOADS_BUCKET}", "prefix_template": "users/{subject_id}/" }
+  ],
+  "lambda": [
+    { "function": "${RELATIONAL_ERASURE_LAMBDA}", "label": "relational-core" }
+  ]
+}

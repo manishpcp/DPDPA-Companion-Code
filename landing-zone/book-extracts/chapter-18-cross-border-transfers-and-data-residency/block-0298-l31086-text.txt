@@ -1,0 +1,3 @@
+Below are a vendor's answers to our government-access questionnaire. Flag answers that are
+evasive, conditional ("where legally permitted" without any challenge commitment), or inconsistent
+with other answers. Return JSON: [{"question_id", "issue", "quote", "follow_up_question"}].

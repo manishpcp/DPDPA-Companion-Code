@@ -1,0 +1,7 @@
+Choose how we use your data. You can change these any time in [SETTINGS_PATH].
+
+[ ] [PURPOSE_1_NAME]: [ONE_LINE_DESCRIPTION]     (needed to provide [CORE_SERVICE])
+[ ] [PURPOSE_2_NAME]: [ONE_LINE_DESCRIPTION]     (optional)
+[ ] [PURPOSE_3_NAME]: [ONE_LINE_DESCRIPTION]     (optional)
+
+[BUTTON: Save my choices]

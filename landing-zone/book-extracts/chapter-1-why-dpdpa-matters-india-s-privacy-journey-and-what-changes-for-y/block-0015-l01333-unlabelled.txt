@@ -1,0 +1,15 @@
+[Public legal text / redacted notes]
+        |
+   G0: input hygiene (no personal data, source attached)
+        |
+   Bedrock Converse (model from KK_BEDROCK_MODEL_ID, temperature 0)
+        |
+   JSON output -> schema validation
+        |
+   G1: source-grounding check (reviewer compares each row to gazette text)
+        |
+   G2: SME review (Legal for obligations; Engineering for controls)
+        |
+   G3: approval by Privacy Programme Lead
+        |
+   G4: store artefact + review record (hashes, IDs) in evidence bucket

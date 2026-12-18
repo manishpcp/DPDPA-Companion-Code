@@ -1,0 +1,2 @@
+vendor_id,name,service,business_owner,processes_personal_data,data_categories,principals_estimate,criticality,cross_border,subprocessors_count,subprocessor_flowdown,dpa_signed,breach_notice_hours,audit_right,deletion_commitment,certifications,last_assessed,countries,govt_access_clause
+V001,SignalDeck Analytics,Product analytics SDK,Growth,yes,device;order;contact,2800000,3,yes,6,no,no,,no,no,,2025-01-10,US;IE,no

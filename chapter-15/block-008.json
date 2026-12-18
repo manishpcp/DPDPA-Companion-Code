@@ -1,0 +1,4 @@
+﻿{"conflicts":[{"type":"period","severity":"high","docs":["RTS-002","RET-001"],
+ "description":"Rights policy sets 45 days for erasure; retention policy sets 30 days.",
+ "suggested_canonical":"30 days internal target, 90 days outer limit","decision_owner":"DPO"}],
+ "gaps":["No policy names who approves exceptions to the AI-use policy."]}

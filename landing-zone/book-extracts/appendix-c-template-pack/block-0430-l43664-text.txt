@@ -1,0 +1,5 @@
+Subject: About your request [REFERENCE]
+Thank you for your request of [DATE]. We are not able to [ACTION] for the following reason:
+[REASON, e.g. identity could not be verified / retention required by [LAW: VERIFY] / request is [OTHER_PERMITTED_GROUND: VERIFY]].
+What we can do: [ALTERNATIVE].
+You can ask us to reconsider at [GRIEVANCE_CONTACT]. After exhausting our grievance process, you may complain to the Data Protection Board of India under section 13(3) using the Board’s published filing instructions.

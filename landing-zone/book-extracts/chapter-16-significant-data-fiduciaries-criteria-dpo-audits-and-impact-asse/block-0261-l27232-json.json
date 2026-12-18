@@ -1,0 +1,24 @@
+[
+  {
+    "id": "R1",
+    "description": "Sensitive life events inferred from basket contents and stored in the feature store",
+    "harm_category": "profiling and sensitive inference",
+    "likelihood": 4,
+    "severity": 4,
+    "mitigation": "Suppress sensitive segments; apply feature-store retention",
+    "owner": "Head of Data Science",
+    "due": "2027-01-31",
+    "residual_likelihood": 4,
+    "residual_severity": 4
+  },
+  {
+    "id": "R2",
+    "description": "No customer-visible control to reset personalisation",
+    "harm_category": "loss of control",
+    "likelihood": 3,
+    "severity": 3,
+    "mitigation": "Add reset control in app settings",
+    "owner": "Head of Product",
+    "due": "2027-02-28"
+  }
+]

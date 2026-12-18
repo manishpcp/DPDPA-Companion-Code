@@ -1,0 +1,14 @@
+﻿[
+  {"area":"in-flight batch jobs",
+   "gap_or_risk":"Spec does not say whether a withdrawal is effective at occurred_at or at delivery time",
+   "why_it_matters_operationally":"A nightly export that started before delivery could still include the person",
+   "question_for_cm":"Is effective_at authoritative, and can it precede delivery by hours?",
+   "suggested_internal_control":"Evaluate consent at export write time; exclude any person with effective_at earlier than export start",
+   "spec_evidence":"NOT_SPECIFIED"},
+  {"area":"deregistration mid-life",
+   "gap_or_risk":"No guidance on artefact state if the CM stops operating",
+   "why_it_matters_operationally":"Withdrawals made through a defunct CM may never arrive",
+   "question_for_cm":"What is the transition and data-return process on suspension or exit?",
+   "suggested_internal_control":"Keep our own signed copies; schedule reconciliation pulls; define a fallback in-app withdrawal route",
+   "spec_evidence":"NOT_SPECIFIED"}
+]

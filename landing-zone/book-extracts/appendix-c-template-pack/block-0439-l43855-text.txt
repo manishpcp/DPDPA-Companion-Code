@@ -1,0 +1,8 @@
+You are giving permission for [CHILD_ALIAS] to use [SERVICE].
+We will process: [DATA_ITEM_LIST_MINIMAL] for [PURPOSE_LIST].
+We will not: track or monitor your child's behaviour, show targeted advertising, or share data with advertisers.
+Optional features (each separate):
+ [ ] [FEATURE_1]: [DESCRIPTION]
+ [ ] [FEATURE_2]: [DESCRIPTION]
+You can review, change or withdraw consent at any time at [PARENT_DASHBOARD_LINK].
+[I give consent]   [I do not consent]   Notice: [NOTICE_LINK]   Language: [LANGUAGE_PICKER]

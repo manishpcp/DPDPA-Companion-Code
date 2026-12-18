@@ -1,0 +1,19 @@
+Architecture docs / ADRs / data-flow notes (sanitised)
+        │
+        ▼
+[1] Sanitise: strip customer data, secrets, personal names
+        │
+        ▼
+[2] Bedrock (model ID from env) + Guardrail  ──►  JSON draft with source quotes
+        │
+        ▼
+[3] Schema validation: reject if fields missing or "status" != DRAFT_AI_PREFILL
+        │
+        ▼
+[4] Human author edits every ★ field; adds NEEDS_HUMAN items
+        │
+        ▼
+[5] Register create --ai-assisted  ──►  submit  ──►  DPO opinion
+        │
+        ▼
+[6] Approver ≠ author; --confirm-human-review; board minute if HIGH

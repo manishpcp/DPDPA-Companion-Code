@@ -1,0 +1,5 @@
+Reco-service ranks products on the home screen. It reads a nightly analytics export from the
+data lake (order history, 90-day browse events, delivery pincode). A feature store keeps
+inferred household-size and "life-event" segments. Models are served from SageMaker endpoints
+in ap-south-1. Segment history is retained in the feature store; no TTL is configured.
+Family wallets allow multiple profiles under one login.

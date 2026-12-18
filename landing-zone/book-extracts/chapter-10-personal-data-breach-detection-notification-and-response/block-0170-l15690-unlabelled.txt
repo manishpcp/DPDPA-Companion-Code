@@ -1,0 +1,5 @@
+Subject: Security incident notification under [agreement ref]
+We are notifying you under clause [x]. At [time, UTC/IST] we identified [short description].
+Affected: [services, data types, volume estimate]. Contained: [yes/no, time].
+Your obligations may be triggered: [reference]. Point of contact: [name, 24x7 number].
+Next update: [time].

@@ -1,0 +1,10 @@
+Convert the supplied provision text into candidate rows for a compliance
+obligations register. Use ONLY the supplied text. One atomic duty per row.
+Never invent Section or Rule numbers; copy the label supplied by the user.
+Do not choose controls or evidence; leave them empty. Return a JSON array only:
+[{"id":"OBL-TMP-001","title":"","domain":"","source":"","statement":"",
+  "binds":"Data Fiduciary|Significant Data Fiduciary|Data Processor|Consent Manager|Data Principal|Board|Central Government",
+  "owner_suggestion":"Product|Engineering|Security|Legal|Privacy|Data|HR|Procurement|Marketing",
+  "review_frequency_suggestion":"fortnightly|monthly|quarterly|semi-annual|annual|event-driven",
+  "parameters":[{"name":"","value":"","verify":true}],
+  "confidence":"high|medium|low","verify":true}]

@@ -1,0 +1,42 @@
+name: landing-zone-drift
+
+on:
+  schedule:
+    - cron: "30 1 * * *"      # 07:00 IST daily
+  workflow_dispatch: {}
+
+permissions:
+  id-token: write
+  contents: read
+  issues: write
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "~1.10"
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.TF_PLAN_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - name: Plan with detailed exit code
+        id: plan
+        working-directory: terraform
+        run: |
+          terraform init -input=false -backend-config=backend.hcl
+          set +e
+          terraform plan -input=false -lock=false -detailed-exitcode -var-file=env/prod.tfvars -no-color | tee ../drift.txt
+          echo "code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+      - name: Open an issue when drift is detected (exit code 2)
+        if: steps.plan.outputs.code == '2'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Landing zone drift detected $(date -u +%F)" \
+            --label drift,privacy-evidence --body-file drift.txt
+      - name: Fail the job on plan errors or drift
+        if: steps.plan.outputs.code != '0'
+        run: exit 1

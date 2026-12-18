@@ -1,0 +1,16 @@
+﻿{
+  "overall_risk": "HIGH",
+  "changes": [
+    {"address": "aws_kms_key.consent_ledger", "action": "create", "privacy_relevance": "HIGH",
+     "areas": ["encryption", "residency", "tagging"],
+     "concerns": ["Key rotation is disabled", "Multi-Region key is requested; replication outside India is not shown to be prevented", "Only one tag key is shown; mandatory tags may be missing"],
+     "questions_for_reviewer": ["Is a single-Region key sufficient for this ledger?", "Which tags carry the data classification?"]},
+    {"address": "module.org_trail.aws_cloudtrail.org", "action": "delete, create", "privacy_relevance": "HIGH",
+     "areas": ["logging"],
+     "concerns": ["Replacing the organization trail can create a gap in audit logs"],
+     "questions_for_reviewer": ["Is there a continuity plan so a second trail records during the replacement?"]}
+  ],
+  "evidence_impact": ["LZ-LOG-01 may report FAIL during the replacement window"],
+  "rollback_notes": ["Recreate the previous trail definition from the last applied plan; verify log file validation after restore"],
+  "disclaimer": "Advisory only; not a legal opinion and not an approval."
+}

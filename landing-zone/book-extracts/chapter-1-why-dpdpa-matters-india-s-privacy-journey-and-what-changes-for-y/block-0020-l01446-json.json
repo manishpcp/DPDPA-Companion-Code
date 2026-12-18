@@ -1,0 +1,12 @@
+{
+  "obligation_id": "OBL-004",
+  "impacts": {
+    "Product": ["Design a withdrawal path as prominent as the consent prompt", "Show current consent status in account settings"],
+    "Engineering": ["Record withdrawal events with timestamp and purpose", "Propagate withdrawal to downstream pipelines promptly"],
+    "Marketing": ["Stop consent-dependent sends once withdrawal is recorded"],
+    "Procurement": ["Ensure messaging and analytics vendors honour suppression signals"],
+    "HR": [],
+    "Legal": ["Define consequences of withdrawal in notices"],
+    "Security": []
+  }
+}

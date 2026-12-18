@@ -1,0 +1,44 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ConformancePacks",
+      "Effect": "Allow",
+      "Action": [
+        "config:PutConformancePack", "config:DeleteConformancePack",
+        "config:DescribeConformancePacks", "config:DescribeConformancePackStatus",
+        "config:GetConformancePackComplianceSummary", "config:GetConformancePackComplianceDetails"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "ConfigServiceLinkedRoles",
+      "Effect": "Allow",
+      "Action": "iam:CreateServiceLinkedRole",
+      "Resource": "*",
+      "Condition": {
+        "StringEquals": { "iam:AWSServiceName": ["config.amazonaws.com", "configconforms.amazonaws.com"] }
+      }
+    },
+    {
+      "Sid": "SecurityHubStandards",
+      "Effect": "Allow",
+      "Action": [
+        "securityhub:EnableSecurityHub", "securityhub:DescribeHub", "securityhub:DisableSecurityHub",
+        "securityhub:DescribeStandards", "securityhub:GetEnabledStandards",
+        "securityhub:BatchEnableStandards", "securityhub:BatchDisableStandards",
+        "securityhub:CreateFindingAggregator", "securityhub:ListTagsForResource"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "AuditManagerFrameworks",
+      "Effect": "Allow",
+      "Action": [
+        "auditmanager:CreateControl", "auditmanager:CreateAssessmentFramework",
+        "auditmanager:ListAssessmentFrameworks"
+      ],
+      "Resource": "*"
+    }
+  ]
+}

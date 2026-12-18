@@ -1,0 +1,26 @@
+{
+  "activity_id": "PA-014",
+  "proposed_role": "fiduciary",
+  "counterparty_roles": [
+    {"party": "InsightLoom", "proposed_role": "processor"}
+  ],
+  "question_answers": [
+    {"q": 1, "answer": "fiduciary", "reason": "KiranaKart set the funnel-improvement purpose."},
+    {"q": 2, "answer": "fiduciary", "reason": "KiranaKart chooses which events are sent."},
+    {"q": 3, "answer": "processor", "reason": "The clause lets the vendor reuse aggregated data for its own models, which points to the vendor acting as a Fiduciary for that secondary purpose."},
+    {"q": 4, "answer": "fiduciary", "reason": "KiranaKart is the customer-facing party named in the notice."},
+    {"q": 5, "answer": "unclear", "reason": "Vendor benefit from benchmarking is not quantified."},
+    {"q": 6, "answer": "unclear", "reason": "Termination data handling is not stated."}
+  ],
+  "confidence": "medium",
+  "contract_implications": [
+    "Restrict vendor use to KiranaKart's instructions for this purpose.",
+    "Prohibit secondary use for the vendor's own models and benchmarks, or treat it as a separate disclosure with its own basis.",
+    "Add return/deletion on termination."
+  ],
+  "open_questions": [
+    "Does aggregated data remain linkable to individuals or devices?",
+    "What does the contract say about termination and sub-processors?"
+  ],
+  "escalate_to_counsel": true
+}

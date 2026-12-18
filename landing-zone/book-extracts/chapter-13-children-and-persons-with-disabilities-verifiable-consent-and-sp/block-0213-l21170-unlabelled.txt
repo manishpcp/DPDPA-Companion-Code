@@ -1,0 +1,11 @@
+UNKNOWN ──declares adult──▶ ADULT
+   │
+   └─declares under 18──▶ UNDER_18 / RESTRICTED (gate data only)
+                              │ parent notified, 7-day window
+                              ▼
+                        PENDING_PARENT ──timeout / reject──▶ NOT_GRANTED (purge optional data)
+                              │ parent verified (Rule 10 pathway)
+                              ▼
+                           ACTIVE ──revoke──▶ REVOKED ──▶ erasure workflow
+                              │ expires_at reached ──▶ EXPIRED ──▶ re-consent or restrict
+                              └ 18th birthday ──▶ LAPSED ──▶ adult's own consent

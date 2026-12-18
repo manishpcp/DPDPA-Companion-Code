@@ -1,0 +1,8 @@
+[ENTITY_NAME] will use your [DATA_ITEM_LIST_SHORT] to [PURPOSE_1_SHORT] and [PURPOSE_2_SHORT].
+
+You can withdraw your consent at any time at [WITHDRAWAL_LINK_OR_MENU_PATH].
+You can access, correct or erase your data at [RIGHTS_LINK].
+Questions or complaints: [CONTACT_NAME_OR_TITLE], [EMAIL], [PHONE].
+After exhausting our grievance process, you may complain to the Data Protection Board of India under section 13(3) using the Board’s published filing instructions.
+
+Read the full notice: [FULL_NOTICE_LINK]     Available in: [ENGLISH] [LANGUAGE_2] [LANGUAGE_3]

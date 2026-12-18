@@ -1,0 +1,7 @@
+consent-ledger/
+├── versions.tf
+├── variables.tf
+├── main.tf
+├── outputs.tf
+└── lambda/
+    └── handler.py        # from 6(c)

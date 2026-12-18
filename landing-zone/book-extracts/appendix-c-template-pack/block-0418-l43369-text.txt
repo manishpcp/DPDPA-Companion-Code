@@ -1,0 +1,2 @@
+We have stopped using your [DATA_ITEM] for [PURPOSE]. We must keep [RECORDS] for [PERIOD] under [APPLICABLE_LEGAL_CITATION].
+During that time we will use them only for [LEGAL_PURPOSE] and will then erase them.

@@ -1,0 +1,12 @@
+﻿{
+  "prefix": "inquiries",
+  "sources": [
+    {"category": "policies", "type": "local", "paths": ["./exports/policies/**/*.pdf"]},
+    {"category": "tickets", "type": "local", "paths": ["./exports/tickets/*.json"]},
+    {"category": "attestations", "type": "local", "paths": ["./exports/attestations/*.pdf"]},
+    {"category": "consent-ledger", "type": "s3", "bucket_env": "LEDGER_EXPORT_BUCKET", "prefix": "exports/INQ-2027-001/", "max_objects": 500},
+    {"category": "cloudtrail", "type": "cloudtrail_lake", "eds_id_env": "MGMT_EDS_ID", "name": "consent-withdrawal-calls",
+     "statement": "SELECT eventTime, eventName, userIdentity.arn, sourceIPAddress FROM {EDS} WHERE eventTime BETWEEN '{START}' AND '{END}' ORDER BY eventTime"},
+    {"category": "controls", "type": "audit_manager", "assessment_id_env": "AUDIT_ASSESSMENT_ID", "max_folders": 200}
+  ]
+}

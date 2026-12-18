@@ -1,0 +1,20 @@
+{
+  "control_id": "UCL-IR-01",
+  "mappings": [
+    {"regime_id": "it_certin", "reference": "CERT-In Directions 28 Apr 2022, para (i)",
+     "evidence_quote": "<verbatim sentence from the excerpt about reporting within 6 hours>",
+     "coverage": "partial",
+     "gap": "Control defines the clock but not the CERT-In report content or submission channel.",
+     "overlay_needed": true,
+     "framework_ids": ["iso27001_2022:5.26", "soc2:CC7.4", "nist_csf_2:RS.CO"],
+     "confidence": "medium"},
+    {"regime_id": "sg_pdpa", "reference": "PDPA Part 6A",
+     "evidence_quote": "<verbatim sentence from the excerpt about notifying within 3 calendar days>",
+     "coverage": "partial",
+     "gap": "Assessment-of-notifiability step and the calendar-day clock are not in the control.",
+     "overlay_needed": true,
+     "framework_ids": ["soc2:P6.6", "nist_csf_2:RS.MA"],
+     "confidence": "medium"}
+  ],
+  "not_found": [{"regime_id": "gdpr", "question": "Excerpt does not state the content required for the notification."}]
+}

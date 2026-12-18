@@ -1,0 +1,10 @@
+{
+  "register": [
+    {"id": "OBL-015", "statement": "Retain logs for the minimum period the Rules specify", "control_ids": ["CTL-015"], "evidence_ids": ["EVD-016"]},
+    {"id": "OBL-019", "statement": "Erase on withdrawal or when purpose is served", "control_ids": ["CTL-019"], "evidence_ids": ["EVD-020"]}
+  ],
+  "inventory": [
+    {"control": "CloudWatch log groups", "attribute": "retention_days", "value": 30, "evidence": "none stored"},
+    {"control": "User soft-delete flag", "attribute": "scope", "value": "primary database only", "evidence": "none stored"}
+  ]
+}

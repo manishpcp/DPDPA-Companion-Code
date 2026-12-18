@@ -1,0 +1,15 @@
+SCHEMA:
+[{"id":"TC-001","category":"auth|schema|idempotency|ordering|withdrawal|expiry|clock|size|resilience|key_rotation",
+  "title":"","preconditions":"","steps":[""],"expected":"","assumption":false,"question_for_cm":"",
+  "spec_reference":"<section or line from the spec>"}]
+
+REQUIRED COVERAGE (at least two cases each): signature tampering; replay and clock skew;
+duplicate delivery; out-of-order versions; withdrawal before grant; partial withdrawal;
+expiry boundary; oversized body; unknown key id; key rotation overlap; ledger writer outage;
+downstream consumer outage; Unicode and Indic-language purpose descriptions;
+concurrent events for the same artefact.
+
+SPECIFICATION (sanitised):
+<<<
+{{CM_SPEC_TEXT}}
+>>>

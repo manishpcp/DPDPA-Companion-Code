@@ -1,0 +1,38 @@
+DPIA REPORT
+Reference: [DPIA_ID]   Version: [VERSION]   Date: [DATE]   Assessment period: [START] to [END]
+Project / processing: [NAME]   Owner: [BUSINESS_OWNER]   Assessor: [NAME]   Reviewer: [DPO / PRIVACY_LEAD]
+
+1. Description of processing
+   Purpose(s): [PURPOSE_LIST]       Legal basis: [CONSENT / LEGITIMATE USE: VERIFY]
+   Data Principals: [CATEGORIES, volume: [ESTIMATE]]    Data items: [LIST]    Children or persons with disabilities: [YES/NO]
+   Data flow summary: [DIAGRAM_REF]; collection -> storage -> use -> sharing -> deletion
+   Systems and vendors: [LIST]    Locations and transfers: [LIST]    Retention: [SCHEDULE_REF]
+   Automated decision-making, profiling or AI: [DESCRIBE]
+
+2. Necessity and proportionality
+   Why is each data item needed? [JUSTIFICATION_PER_ITEM]
+   Less intrusive alternatives considered: [LIST]
+   Data minimisation measures: [LIST]
+
+3. Risk identification (to Data Principals, not only to the organisation)
+   | # | Risk description | Likelihood [1-5] | Severity [1-5] | Inherent score | Existing controls | Residual score |
+   | R1 | [UNAUTHORISED_ACCESS_OR_LEAK] | [ ] | [ ] | [ ] | [ ] | [ ] |
+   | R2 | [EXCESSIVE_COLLECTION_OR_USE] | [ ] | [ ] | [ ] | [ ] | [ ] |
+   | R3 | [INACCURACY_OR_UNFAIR_OUTCOME] | [ ] | [ ] | [ ] | [ ] | [ ] |
+   | R4 | [LOSS_OF_RIGHTS_OR_CONTROL] | [ ] | [ ] | [ ] | [ ] | [ ] |
+   | R5 | [CROSS_BORDER_OR_THIRD_PARTY_RISK] | [ ] | [ ] | [ ] | [ ] | [ ] |
+   | R6 | [CHILDREN_SPECIFIC_RISK] | [ ] | [ ] | [ ] | [ ] | [ ] |
+
+4. Measures to reduce risk
+   | Risk # | Measure | Owner | Due date | Status |
+   | [R#] | [MEASURE] | [OWNER] | [DATE] | [OPEN/DONE] |
+
+5. Consultation
+   Internal: [SECURITY, LEGAL, PRODUCT]   External (processors, representatives of Data Principals if appropriate): [LIST]
+
+6. Conclusion and sign-off
+   Overall residual risk: [LOW / MEDIUM / HIGH]
+   Decision: [PROCEED / PROCEED WITH CONDITIONS: [LIST] / DO NOT PROCEED]
+   Sign-off: DPO/Privacy [NAME, DATE]   Business owner [NAME, DATE]   CISO [NAME, DATE]
+   Review date: [DATE or TRIGGER, e.g. material change]
+   [OPTIONAL: Input to independent data audit: [REF]]

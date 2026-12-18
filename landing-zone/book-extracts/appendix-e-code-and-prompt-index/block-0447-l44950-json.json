@@ -1,0 +1,17 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "WriteEvidenceOnly",
+      "Effect": "Allow",
+      "Action": ["s3:PutObject"],
+      "Resource": "arn:aws:s3:::<evidence-bucket-name>/conformance/*"
+    },
+    {
+      "Sid": "ReadComplianceSummary",
+      "Effect": "Allow",
+      "Action": ["config:GetConformancePackComplianceSummary"],
+      "Resource": "*"
+    }
+  ]
+}

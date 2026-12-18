@@ -1,0 +1,26 @@
+﻿{
+  "Comment": "Inquiry evidence workflow with human approval before sealing",
+  "StartAt": "ValidateRequest",
+  "States": {
+    "ValidateRequest": {"Type": "Task", "Resource": "${VALIDATE_LAMBDA_ARN}", "Next": "ApplyLegalHold"},
+    "ApplyLegalHold": {"Type": "Task", "Resource": "${HOLD_LAMBDA_ARN}", "Next": "CollectEvidence"},
+    "CollectEvidence": {
+      "Type": "Parallel",
+      "Branches": [
+        {"StartAt": "RunLogQueries", "States": {"RunLogQueries": {"Type": "Task", "Resource": "${QUERY_LAMBDA_ARN}", "End": true}}},
+        {"StartAt": "ExportTickets", "States": {"ExportTickets": {"Type": "Task", "Resource": "${TICKET_LAMBDA_ARN}", "End": true}}},
+        {"StartAt": "ExportAttestations", "States": {"ExportAttestations": {"Type": "Task", "Resource": "${AUDIT_LAMBDA_ARN}", "End": true}}}
+      ],
+      "Next": "MacieAndAssemble"
+    },
+    "MacieAndAssemble": {"Type": "Task", "Resource": "${ASSEMBLE_LAMBDA_ARN}", "Next": "SecondPersonVerify"},
+    "SecondPersonVerify": {
+      "Type": "Task",
+      "Resource": "arn:aws:states:::sqs:sendMessage.waitForTaskToken",
+      "Parameters": {"QueueUrl": "${APPROVAL_QUEUE_URL}", "MessageBody": {"inquiry_id.$": "$.inquiry_id", "task_token.$": "$$.Task.Token"}},
+      "TimeoutSeconds": 86400,
+      "Next": "SealPack"
+    },
+    "SealPack": {"Type": "Task", "Resource": "${SEAL_LAMBDA_ARN}", "End": true}
+  }
+}

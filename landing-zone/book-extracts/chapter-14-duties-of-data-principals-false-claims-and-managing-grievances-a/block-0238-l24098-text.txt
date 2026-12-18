@@ -1,0 +1,13 @@
+Allowed categories: access_request_delay, correction_not_applied, erasure_not_completed,
+consent_withdrawal_ignored, unwanted_marketing, account_security_concern, notice_unclear,
+breach_concern, unauthorised_request_on_my_behalf, other
+Task: group the tickets into clusters. For each cluster return
+{"cluster_name": str, "category": one allowed category, "ticket_ids": [str],
+"summary": str (max 40 words, no personal data), "root_cause_hypotheses": [{"hypothesis": str,
+"evidence_ticket_ids": [str], "confidence": "low|medium|high", "how_to_validate": str}],
+"suggested_owner": str, "urgency_signals": [str], "possible_abuse_signals": [str]}
+"possible_abuse_signals" may list neutral observable patterns (for example "identical wording across
+tickets") and must not state conclusions. Return {"clusters": [...]}.
+<tickets>
+{JSONL_OF_REDACTED_TICKETS}
+</tickets>

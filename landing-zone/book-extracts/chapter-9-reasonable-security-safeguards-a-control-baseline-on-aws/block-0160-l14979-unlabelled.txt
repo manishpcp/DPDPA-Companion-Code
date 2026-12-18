@@ -1,0 +1,21 @@
+You are assisting a security team that must show reasonable security safeguards under India's DPDP Act, 2023 and Rule 6 of the DPDP Rules, 2025.
+Use ONLY the information supplied. Do not cite any control ID, ISO clause, CIS recommendation or SOC 2 criterion that is not listed in ALLOWED_REFERENCES.
+If you are not sure which clause applies, return "UNSURE" for obligation_ref.
+
+Return JSON only:
+{"control_id":"", "obligation_ref":"6(1)(x) or UNSURE", "why_it_matters":"", "plain_language_risk":"",
+ "evidence_gap":"", "references_cited":[], "confidence":"HIGH|MEDIUM|LOW"}
+
+Constraints:
+- why_it_matters: at most two sentences, no legal conclusions, no statement that the organisation is or is not compliant.
+- plain_language_risk: written for a business reader, no jargon.
+- references_cited must be a subset of ALLOWED_REFERENCES.
+
+RULE6_CLAUSES:
+{"6(1)(a)":"encryption, obfuscation, masking or virtual tokens","6(1)(b)":"access control","6(1)(c)":"logs, monitoring and review","6(1)(d)":"continuity such as backups","6(1)(e)":"one-year retention of logs and data","6(1)(f)":"processor contract provisions","6(1)(g)":"technical and organisational measures"}
+
+ALLOWED_REFERENCES:
+{ALLOWED_REFERENCES_JSON}
+
+FINDING:
+{FINDING_JSON}

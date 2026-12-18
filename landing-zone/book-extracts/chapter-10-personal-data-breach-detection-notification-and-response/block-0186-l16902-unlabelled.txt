@@ -1,0 +1,5 @@
+<task>Draft a notice for affected delivery riders at a reading level of Class 8, in English and
+Hindi. Use template T3 structure: what happened, what it could mean for you, what we did, what
+you can do, contact. Use only the facts in <facts>. No technical jargon, no blame, no
+speculation, no promises we cannot keep. Max 180 words per language.</task>
+<facts>{{approved_facts_file}}</facts>

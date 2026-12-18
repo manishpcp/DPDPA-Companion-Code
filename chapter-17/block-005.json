@@ -1,0 +1,9 @@
+﻿{
+  "contract": "consent-ledger-append/v1",
+  "event_id": "â€¦", "event_type": "CONSENT_WITHDRAWN",
+  "artefact_id": "â€¦", "artefact_version": 2,
+  "data_principal_ref": "â€¦", "purposes": [], "notice": {}, "validity": {},
+  "withdrawal": {}, "occurred_at": "â€¦",
+  "evidence": {"consent_manager_id": "â€¦", "key_id": "â€¦", "timestamp": "â€¦",
+               "signature": "â€¦", "raw_body_b64": "â€¦", "body_sha256": "â€¦"}
+}

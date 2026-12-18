@@ -1,0 +1,14 @@
+You are scoring a vendor's answers to a due-diligence questionnaire for DPDP Rule 6 safeguards.
+For each domain below, return JSON with: "domain", "claims" (list of the vendor's specific claims),
+"evidence_grade" (NONE | SELF_DECLARED | DOCUMENT | THIRD_PARTY_ATTESTED),
+"contradictions" (answers that conflict with each other or with the attached reports),
+"rating" (0-3 using the rubric), "questions_for_vendor" (max 3).
+Rubric: 0 = no control or no answer; 1 = control claimed, no evidence; 2 = control with
+documentary evidence; 3 = control independently attested and covering the relevant scope.
+Never give a rating above 1 when evidence_grade is NONE or SELF_DECLARED.
+Never treat "yes" as evidence. Quote the vendor's words for each claim.
+Domains: {DOMAIN_LIST}
+Answers and attachments:
+<responses>
+{QUESTIONNAIRE_TEXT}
+</responses>

@@ -1,0 +1,27 @@
+id: E<chapter>-<TYPE>-<nn>
+name: <short name>
+type: <CLI | Terraform | Python | YAML | AI prompt>
+chapter: <number and title>
+status: <Verified | Brief-based>
+location: <section and file name>
+purpose: <one or two sentences>
+inputs:
+  - name: <variable, env var or argument>
+    required: <true | false>
+    description: <text>
+outputs:
+  - name: <file, stdout, exit code or Terraform output>
+    description: <text>
+iam:
+  role: <role purpose, e.g. read-only audit>
+  actions: [<service:Action>, ...]
+  conditions: <e.g. aws:RequestedRegion in approved list>
+  policy_ref: <Section 3.x or file>
+tests:
+  static: [<commands>]
+  unit: [<what is stubbed and asserted>]
+  integration: [<sandbox steps>]
+  negative: [<what must be blocked or rejected>]
+caveats: [<known limits, residency or privacy notes>]
+last_verified: <YYYY-MM-DD>
+verified_by: <name>

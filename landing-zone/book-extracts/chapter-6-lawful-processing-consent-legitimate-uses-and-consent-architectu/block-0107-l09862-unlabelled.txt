@@ -1,0 +1,4 @@
+Rewrite the consent text below to a reading level suitable for a Class 8 student.
+You must keep: every data item, every use, the refusal effect and the withdrawal instruction.
+You must not add new uses, remove data items, or soften the refusal effect.
+After the rewrite, list any element you could not keep and why. Return JSON: {"text": ..., "dropped_elements": []}.

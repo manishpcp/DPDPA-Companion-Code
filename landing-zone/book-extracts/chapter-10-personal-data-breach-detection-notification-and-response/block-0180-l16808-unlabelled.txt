@@ -1,0 +1,12 @@
+$ python breach_clock.py --severity HIGH --awareness 2026-12-05T10:42:00+05:30 \
+    --regimes DPDPA,CERTIN --no-upload
+{
+  "incident_id": "PDB-20261205-1F3A9C",
+  "severity": "HIGH", "impact": 2, "requires_incident": true,
+  "clocks": [
+    {"id": "CERTIN_REPORT", "due_ist": "2026-12-05 16:42 IST", "kind": "statutory_period", ...},
+    {"id": "DPDPA_BOARD_INITIAL", "due_ist": "2026-12-06 10:42 IST", "kind": "internal_target", ...},
+    {"id": "DPDPA_PRINCIPAL_INTIMATION", "due_ist": "2026-12-07 10:42 IST", ...},
+    {"id": "DPDPA_BOARD_DETAILED", "due_ist": "2026-12-08 10:42 IST", ...}
+  ]
+}

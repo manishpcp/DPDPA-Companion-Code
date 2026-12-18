@@ -1,0 +1,7 @@
+Step 1  Age check               -> Step 2 if under 18 (or unsure); otherwise normal flow
+Step 2  Child-safe landing       -> No data beyond [MINIMUM_DATA] collected
+Step 3  Parent/guardian details  -> Parent contact collected
+Step 4  Parent verification      -> [VERIFICATION_METHOD]
+Step 5  Parent notice and consent-> Purpose-specific, per feature
+Step 6  Child account activation -> Restricted mode (no tracking, no targeted ads)
+Step 7  Ongoing control          -> Parent dashboard, revocation, expiry and re-verification

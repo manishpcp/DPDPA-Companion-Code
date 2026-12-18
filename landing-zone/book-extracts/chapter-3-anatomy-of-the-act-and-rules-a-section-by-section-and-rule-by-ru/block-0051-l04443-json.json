@@ -1,0 +1,10 @@
+{
+  "provision": "Rule 7 (paraphrased test excerpt)",
+  "plain_summary": "On becoming aware of a breach, the Data Fiduciary appears required to notify affected Principals promptly in plain language and notify the Board promptly, followed by a detailed report within a prescribed period.",
+  "who_it_binds": ["Data Fiduciary"],
+  "key_terms": ["personal data breach", "without delay", "detailed information"],
+  "numbers_and_periods": [{"value": "prescribed period", "context": "detailed report to the Board; number NOT IN SUPPLIED TEXT"}],
+  "exceptions_or_conditions": ["Extension possible on request"],
+  "ambiguities": ["Meaning of 'becoming aware' (trigger point) is not defined in the excerpt"],
+  "needs_legal_review": true
+}

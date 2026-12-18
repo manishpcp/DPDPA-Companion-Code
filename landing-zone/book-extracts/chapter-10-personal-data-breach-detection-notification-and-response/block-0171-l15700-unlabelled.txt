@@ -1,0 +1,4 @@
+We recently identified [a security issue] affecting [limited description]. We acted immediately
+to secure the data, informed the relevant authorities and are contacting affected users directly.
+We have no evidence at this time that [only if true and supportable]. We are investigating with
+[independent specialists] and will share verified updates at [URL]. Users can contact [channel].

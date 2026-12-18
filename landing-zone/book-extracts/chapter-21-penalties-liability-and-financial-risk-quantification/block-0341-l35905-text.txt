@@ -1,0 +1,14 @@
+You are a sceptical quantitative risk reviewer. Below is a Monte Carlo model of DPDPA
+penalty exposure for a quick-commerce and payments company. Using only the inputs
+shown:
+1. List the five assumptions most likely to be wrong, ranked by how much they could
+   change the probability of exceeding the board's risk appetite.
+2. For each, say what observable data would replace the guess.
+3. List scenarios the model omits (for example: a vendor-originated breach, a failed
+   breach notification during a holiday weekend, a consent-flow defect shipped to all
+   users).
+4. Cite the provision and official source for any Section, Rule, ceiling or date you rely on.
+   List claims you cannot substantiate separately.
+5. Do not invent benchmarks or precedents.
+
+[paste assumptions.yaml and summary.json]

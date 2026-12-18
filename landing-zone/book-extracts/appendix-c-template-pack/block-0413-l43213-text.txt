@@ -1,0 +1,49 @@
+PRIVACY NOTICE
+Version [VERSION]   Effective [DATE]   Previous versions: [ARCHIVE_LINK]
+
+1. Who we are
+[ENTITY_NAME] ("we"), [REGISTERED_ADDRESS], is the Data Fiduciary for the personal data described below.
+Contact for privacy questions: [CONTACT_NAME_OR_TITLE], [EMAIL], [PHONE], [POSTAL_ADDRESS].
+[OPTIONAL: Data Protection Officer (as a Significant Data Fiduciary): [DPO_NAME], [DPO_CONTACT]]
+
+2. The personal data we ask for and why
+| Personal data ([DATA_ITEM]) | Specific purpose | Goods, services or uses it enables | Legal basis |
+| [DATA_ITEM_1] | [PURPOSE_1] | [SERVICE_1] | [CHOOSE: Section 6 consent / applicable Section 7 clause and facts] |
+| [DATA_ITEM_2] | [PURPOSE_2] | [SERVICE_2] | [CHOOSE: Section 6 consent / applicable Section 7 clause and facts] |
+We only use your data for the purposes listed. If we want to use it for another purpose, we will ask you first.
+
+3. Who receives your data
+| Recipient category | Why | Location of processing |
+| [PROCESSOR_CATEGORY_1, e.g. payment partner] | [REASON] | [COUNTRY/REGION] |
+| [PROCESSOR_CATEGORY_2, e.g. cloud hosting] | [REASON] | [COUNTRY/REGION] |
+We do not [CHOOSE: sell your personal data / share it for advertising]. [OPTIONAL: Disclosures required by law: [DESCRIBE]]
+
+4. How long we keep it
+[RETENTION_SUMMARY_TABLE_OR_LINK]. Some records are kept longer where a law requires it ([EXAMPLES, e.g. tax and KYC records]).
+
+5. Your rights
+You can: (a) ask for a summary of the personal data we process and who we share it with;
+(b) ask us to correct, complete or update it; (c) ask us to erase it; (d) use our grievance process;
+(e) nominate another person to exercise your rights if you die or cannot act.
+How to exercise them: [RIGHTS_PORTAL_LINK] / [EMAIL] / [PHONE]. Our published grievance-response period is [GRIEVANCE_RESPONSE_PERIOD].
+
+6. Withdrawing consent
+You can withdraw consent as easily as you gave it: [WITHDRAWAL_STEPS]. Withdrawal does not affect processing already done.
+If you withdraw, we will stop processing and, unless law requires us to keep it, erase your data and ask our processors to do the same.
+Some services may not be available without certain data: [CONSEQUENCES_IF_ANY].
+
+7. Complaints
+First contact us: [GRIEVANCE_CONTACT], [EMAIL], response within [PERIOD].
+After exhausting our grievance process, you may complain to the Data Protection Board of India under section 13(3) using the Board’s published filing instructions.
+
+8. Children
+We do not process personal data of anyone under 18 without verifiable consent of a parent or lawful guardian.
+We do not track or behaviourally monitor children or show them targeted advertising. [If applicable, describe processing covered by a specific condition in Rule 12 and the Fourth Schedule.]
+
+9. Security
+We use [SUMMARY_OF_SAFEGUARDS, e.g. encryption, access controls, logging].
+
+10. Changes
+We will tell you about material changes by [METHOD] and, where needed, ask for consent again.
+
+[OPTIONAL: Sector-specific disclosures: [REGULATOR, e.g. RBI] requirements: [TEXT]]

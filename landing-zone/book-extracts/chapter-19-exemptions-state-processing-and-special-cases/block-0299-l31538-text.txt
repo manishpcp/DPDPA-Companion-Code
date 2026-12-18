@@ -1,0 +1,7 @@
+dpdpa-ch19/
+├── example/main.tf                              # root configuration (region variable, module call)
+└── modules/exemption-register/
+    ├── main.tf
+    ├── variables.tf
+    ├── outputs.tf
+    └── src/exemption_register.py               # CLI and Lambda handler (one file)

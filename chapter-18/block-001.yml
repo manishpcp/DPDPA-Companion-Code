@@ -1,0 +1,17 @@
+﻿- id: TR-014
+  name: NimbusCRM customer profiles
+  owner: marketing-platform
+  vendor: NimbusCRM (processor)
+  data_classes: [contact_identifiers, order_segments]
+  data_form: tokenised
+  destination_country: <country>
+  hosting_regions: [<region>]
+  remote_access_from: [<country>]
+  sub_processors: [<list>]
+  binding_rules: [DPDPA-s16, DPDPA-s8-2]
+  necessity_rationale: Lifecycle messaging; no India-hosted option meeting function
+  alternatives_considered: [India-hosted CRM, self-hosted]
+  contract_ref: <contract id>
+  gov_access_assessment: GA-2026-007
+  review_date: 2027-03-31
+  status: active

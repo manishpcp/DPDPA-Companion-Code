@@ -1,0 +1,16 @@
+<statute>
+{{ verified excerpts with IDs, for example [S17-1-c], [S7-i], [R16], [SCH2-a..h] }}
+</statute>
+
+<activity>
+Description: {{ activity description, de-identified }}
+Owner function: {{ function }}
+Data categories: {{ categories }}
+Data subjects: {{ employees | riders | customers | other }}
+Purpose and trigger: {{ for example "investigating suspected promo-credit fraud, case opened 2027-02-10" }}
+Requested basis (if any): {{ clause }}
+Facts the owner relies on: {{ bullet list }}
+</activity>
+
+Task: Test whether the activity may fall within the requested basis or any other provision in
+the excerpts. Follow the rules and return JSON only.

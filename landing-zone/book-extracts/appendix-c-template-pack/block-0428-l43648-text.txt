@@ -1,0 +1,3 @@
+Subject: Your data has been updated [REFERENCE]
+We have updated: [FIELD_LIST] on [DATE]. We have also asked [PROCESSOR_CATEGORY] to update their copies.
+If you think anything is still wrong, reply to this message or contact [CONTACT].

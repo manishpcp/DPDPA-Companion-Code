@@ -1,0 +1,5 @@
+POST /webhooks/consent. Each request carries X-Key-Id, X-Timestamp and X-Signature. The CM
+retries on any non-2xx response with exponential backoff for 24 hours. Events carry an
+event_type of GRANTED, MODIFIED, WITHDRAWN or EXPIRED and a monotonically increasing version
+per artefact. WITHDRAWN may include purpose_codes for partial withdrawal. Events are delivered
+at least once. Ordering is not guaranteed.

@@ -1,0 +1,22 @@
+SCHEMA:
+{
+  "status": "DRAFT_AI_PREFILL",
+  "system_name": {"value": "", "source_quote": "", "gap_note": ""},
+  "purposes": [{"value": "", "source_quote": "", "gap_note": ""}],
+  "data_principal_categories": [{"value": "", "source_quote": "", "gap_note": ""}],
+  "personal_data_categories": [{"value": "", "source_quote": "", "gap_note": ""}],
+  "inferred_or_sensitive_data": [{"value": "", "source_quote": "", "gap_note": ""}],
+  "data_sources": [{"value": "", "source_quote": "", "gap_note": ""}],
+  "processors_and_regions": [{"value": "", "source_quote": "", "gap_note": ""}],
+  "retention": {"value": "", "source_quote": "", "gap_note": ""},
+  "automated_decision_making": {"value": "", "source_quote": "", "gap_note": ""},
+  "candidate_risks_for_human_scoring": [
+    {"description": "", "harm_category": "", "source_quote": "", "suggested_mitigation_ideas": [""]}
+  ],
+  "open_questions_for_author": [""]
+}
+
+INPUT (sanitised architecture notes):
+<<<
+{{ARCHITECTURE_TEXT}}
+>>>

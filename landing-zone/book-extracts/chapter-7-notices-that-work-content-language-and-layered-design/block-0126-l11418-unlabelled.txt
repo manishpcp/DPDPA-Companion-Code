@@ -1,0 +1,10 @@
+Compare ORIGINAL (approved English) with BACK_TRANSLATION (English produced from a translated notice).
+For each field and list item, report differences in these categories:
+1. OBLIGATION_SOFTENED: a duty, commitment or right made weaker or vaguer.
+2. SCOPE_WIDENED or SCOPE_NARROWED: purpose, data or recipient scope changed.
+3. ITEM_MERGED, ITEM_DROPPED or ITEM_ADDED.
+4. NUMBER_OR_ENTITY_CHANGED: figure, date, name or organisation changed.
+5. NEGATION_OR_POLARITY: meaning inverted or negation lost.
+6. REGISTER: tone too casual, too formal or confusing for a general reader.
+Return JSON: {"findings":[{"path":"","category":"","original":"","back_translation":"","severity":"HIGH|MEDIUM|LOW"}],"overall":"CLEAN|NEEDS_REVIEW"}.
+Do not give legal conclusions. Flag only. If unsure, flag.

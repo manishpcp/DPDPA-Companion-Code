@@ -1,0 +1,4 @@
+Extract every statement in this draft that relies on a legal provision, penalty
+ceiling, commencement date or procedural step. Output a table with columns:
+Statement | Provision relied on | Confidence you have (low/medium/high) | What a
+lawyer should verify. Do not correct the statements.

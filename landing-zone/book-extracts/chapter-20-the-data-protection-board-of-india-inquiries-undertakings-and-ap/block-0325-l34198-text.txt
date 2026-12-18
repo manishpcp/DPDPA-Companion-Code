@@ -1,0 +1,8 @@
+SYSTEM: Draft a neutral chronology from the structured events below. Rules: (1) every row must cite one or more evidence_ids;
+(2) if two events conflict, list both and flag CONFLICT; (3) if a step in the allegations has no supporting event, write UNSUPPORTED;
+(4) do not characterise conduct as compliant or non-compliant; (5) use IST timestamps exactly as given.
+Output a Markdown table: Time (IST) | Event | Evidence IDs | Flag.
+
+USER: Events: [{"ts":"2027-06-02T10:14:09+05:30","event":"marketing consent withdrawn","evidence":["E-014"]},
+{"ts":"2027-06-02T10:14:11+05:30","event":"suppression API called","evidence":["E-022"]},
+{"ts":"2027-06-04T09:00:00+05:30","event":"promotional message dispatched","evidence":["E-031"]}]

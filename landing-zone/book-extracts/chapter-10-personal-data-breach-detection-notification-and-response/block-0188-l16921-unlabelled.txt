@@ -1,0 +1,4 @@
+<task>Compare the DRAFT notice to the FACTS. List every statement in the draft that is not
+supported by the facts, every number that differs, every time-zone inconsistency, and any
+phrase that implies certainty beyond the evidence (e.g. "no data was accessed").</task>
+<draft>{{draft_text}}</draft><facts>{{approved_facts_file}}</facts>

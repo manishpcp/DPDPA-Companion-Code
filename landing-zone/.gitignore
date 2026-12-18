@@ -1,0 +1,18 @@
+# Terraform working directories and generated state/plans
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfplan
+**/backend.hcl
+**/*.auto.tfvars
+**/*.auto.tfvars.json
+/terraform/env/prod.tfvars
+
+# Local Python and generated outputs
+**/__pycache__/
+**/*.py[cod]
+**/crosswalk_out/
+
+# Local operating-system files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+<task>Generate 25 test cases to try to bypass the age gate and the parental-consent flow
+(shared devices, back navigation, clock changes, forwarded links, expired and replayed
+tokens, mid-checkout revocation). Format: ID | Steps | Expected result | Control under test.
+Do not include real credentials or personal data.</task>
+<spec>{{flow_description}}</spec>

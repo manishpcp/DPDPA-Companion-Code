@@ -1,0 +1,16 @@
+﻿[
+  {
+    "obligation_id": "OBL-015",
+    "assessment": "GAP",
+    "reason": "Inventory shows 30-day retention and no stored evidence; the register references CTL-015 and EVD-016, neither of which appears in the inventory.",
+    "suggested_next_step": "Compare the retention period in the Rules text with 30 days; define CTL-015 and capture evidence EVD-016.",
+    "needs_human_review": true
+  },
+  {
+    "obligation_id": "OBL-019",
+    "assessment": "PARTIAL",
+    "reason": "A soft-delete flag exists for the primary database only; no control covers indices, the data lake or transcripts and no evidence is stored.",
+    "suggested_next_step": "Extend inventory to all stores; design CTL-019 erasure orchestration (Chapter 12).",
+    "needs_human_review": true
+  }
+]

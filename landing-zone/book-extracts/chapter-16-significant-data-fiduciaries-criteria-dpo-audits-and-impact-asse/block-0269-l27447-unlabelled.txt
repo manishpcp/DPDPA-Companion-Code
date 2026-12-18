@@ -1,0 +1,11 @@
+Given the model card text below, produce a due-diligence checklist as JSON with these keys:
+"purpose_clear", "decision_impact", "training_data_provenance_documented", "proxy_variable_risk",
+"fairness_testing_described", "explainability_described", "human_review_path_described",
+"monitoring_described", "change_control_described". For each key return
+{"answer":"YES|NO|UNCLEAR","evidence_quote":"<verbatim, max 25 words or empty>","follow_up_question":""}.
+Never infer facts that are not in the card. If the card is silent, answer "NO" or "UNCLEAR".
+
+MODEL CARD:
+<<<
+{{MODEL_CARD_TEXT}}
+>>>

@@ -1,0 +1,1 @@
+Security incident notice: [ONE_LINE_SUMMARY]. Read what happened and what to do: [LINK].

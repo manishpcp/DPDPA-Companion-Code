@@ -1,0 +1,16 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "InvokeApprovedModelOnly",
+      "Effect": "Allow",
+      "Action": ["bedrock:InvokeModel"],
+      "Resource": [
+        "arn:aws:bedrock:${AWS_REGION}::foundation-model/<approved-model-id>"
+      ],
+      "Condition": {
+        "StringEquals": { "aws:RequestedRegion": "${AWS_REGION}" }
+      }
+    }
+  ]
+}

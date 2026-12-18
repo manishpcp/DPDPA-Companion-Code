@@ -1,0 +1,12 @@
+dpdpa-landing-zone/
+├── terraform/                    # root: composes modules for the management/security/log accounts
+│   ├── modules/                  # versioned, individually testable modules
+│   │   ├── scp-guardrails/
+│   │   ├── log-archive/
+│   │   ├── org-trail/
+│   │   ├── security-baseline/    # applied per account via account vending
+│   │   └── evidence-collector/
+│   └── env/prod.tfvars
+├── policy/opa/                   # privacy policy as code, with unit tests
+├── scripts/                      # bootstrap.sh, plan_review.py
+└── .github/workflows/            # terraform.yml (gated), drift.yml (scheduled)

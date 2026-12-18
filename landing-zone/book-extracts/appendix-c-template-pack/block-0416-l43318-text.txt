@@ -1,0 +1,2 @@
+[ENTITY_NAME]: May we use your [DATA_ITEM] for [PURPOSE]? Reply YES to agree or NO to decline.
+You can withdraw any time: [SHORT_LINK]. Notice: [NOTICE_LINK].

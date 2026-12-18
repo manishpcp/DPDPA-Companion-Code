@@ -1,0 +1,11 @@
+kk-foundation/
+├── versions.tf
+├── providers.tf
+├── variables.tf
+├── main.tf
+├── outputs.tf
+└── modules/
+    └── kk-context/
+        ├── main.tf
+        ├── variables.tf
+        └── outputs.tf

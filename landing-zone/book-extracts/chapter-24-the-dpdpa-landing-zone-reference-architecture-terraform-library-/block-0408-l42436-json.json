@@ -1,0 +1,8 @@
+[
+  {"address": "aws_kms_key.consent_ledger", "type": "aws_kms_key", "actions": ["create"],
+   "changed_attributes": ["description", "enable_key_rotation", "multi_region"],
+   "safe_values": {"enable_key_rotation": false, "multi_region": true},
+   "tag_keys": ["owner"]},
+  {"address": "module.org_trail.aws_cloudtrail.org", "type": "aws_cloudtrail", "actions": ["delete", "create"],
+   "changed_attributes": ["name"], "safe_values": {}, "tag_keys": []}
+]

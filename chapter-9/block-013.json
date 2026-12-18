@@ -1,0 +1,5 @@
+﻿{"control_id":"S3.1","obligation_ref":"6(1)(b)",
+ "why_it_matters":"Public access settings are a basic barrier against unauthorised access to stored personal data.",
+ "plain_language_risk":"Files in this storage location could be opened by people outside the company if a policy or permission is set wrongly.",
+ "evidence_gap":"No record that account-level Block Public Access is enforced and monitored.",
+ "references_cited":["S3.1"],"confidence":"HIGH"}

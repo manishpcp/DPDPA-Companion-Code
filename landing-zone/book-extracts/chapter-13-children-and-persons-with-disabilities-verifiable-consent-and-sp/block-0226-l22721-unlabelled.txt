@@ -1,0 +1,6 @@
+<task>Given the event schema below, flag every event or property that would, if fired for an
+under-18 profile, create tracking or behavioural monitoring (e.g., persistent IDs, cross-session
+profiling, ad IDs, funnel analytics that feed personalisation). For each, say whether it can
+be gated by a flag keyed on restricted_mode, and what minimal alternative (e.g., aggregate,
+non-identifying counters) would still support operations.</task>
+<spec>{{event_schema_json}}</spec>

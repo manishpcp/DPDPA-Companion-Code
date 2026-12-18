@@ -1,0 +1,8 @@
+You are a sceptical programme reviewer. Below is a draft DPDPA readiness plan.
+List the five most likely ways it fails to deliver Day-1 minimum viable compliance by
+the main phase date. For each failure give: trigger, early warning sign, which wave
+is hit, and a concrete mitigation. Look especially for: hidden dependencies between
+waves, a shared team overloaded across waves, long-lead third-party items starting
+too late, evidence that would have too little operating history on Day 1, and
+assumptions that rely on a regulatory interpretation not yet confirmed.
+Do not restate the plan. Return JSON: [{"trigger","early_warning","wave","mitigation"}].

@@ -1,0 +1,70 @@
+DATA PROCESSING AGREEMENT (KEY CLAUSES)
+Between [ENTITY_NAME] (Data Fiduciary) and [PROCESSOR_NAME] (Data Processor)
+Effective [DATE]   Master agreement ref: [MSA_REF]
+
+1. Subject matter, nature and duration
+   Processing of [DATA_CATEGORIES] relating to [DATA_PRINCIPAL_CATEGORIES] for [PURPOSE_LIST],
+   for the term of the Master Agreement and until return or erasure under clause 12.
+
+2. Instructions and purpose limitation
+   2.1 Processor processes personal data only on documented instructions of the Fiduciary ([INSTRUCTIONS_REF]).
+   2.2 Processor will not use the data for its own purposes, product improvement, analytics or
+       training of AI or machine-learning models without prior written approval.
+   2.3 Processor will tell the Fiduciary promptly if an instruction appears to breach applicable law.
+
+3. Confidentiality and personnel
+   Authorised personnel only, bound by confidentiality, trained on [DATA_PROTECTION_TOPICS].
+
+4. Security safeguards
+   Processor will maintain safeguards at least equal to [SECURITY_SCHEDULE_REF], including [ENCRYPTION],
+   [ACCESS_CONTROL], [LOGGING_AND_LOG_RETENTION: at least [PERIOD]], [VULNERABILITY_MANAGEMENT],
+   [BUSINESS_CONTINUITY]. The parties must cover the safeguards applicable to the contracted processing under Rule 6(1), including the contractual safeguard provision in Rule 6(1)(f).
+
+5. Location and cross-border transfer
+   5.1 Processing and storage only in [APPROVED_LOCATIONS].
+   5.2 No transfer, remote access or support access from outside India without prior written approval and the
+       controls in [TRANSFER_SCHEDULE_REF]. Record applicable section 16 restrictions, Rule 15 requirements and any stricter sectoral transfer or localisation requirements in that schedule.
+   5.3 Processor will notify the Fiduciary of any change in hosting, support location or sub-processor location.
+
+6. Sub-processors
+   Approved list at [SUBPROCESSOR_LIST_REF]. [NOTICE_PERIOD] days' notice of changes; Fiduciary may object and
+   terminate without penalty. Processor remains liable for sub-processors and flows down equivalent terms.
+
+7. Assistance with rights and grievances
+   Processor will help the Fiduciary respond to access, correction, erasure, grievance and nomination requests
+   within [TIMEFRAME] and will forward any request received directly within [HOURS] hours.
+
+8. Personal data breach
+   8.1 Processor will notify the Fiduciary of any actual or suspected breach without undue delay and within
+       [HOURS] hours of becoming aware. Set this contractual window to leave time for the Fiduciary to meet applicable reporting duties, including CERT-In’s six-hour clock and the Board deadlines under Rule 7.
+   8.2 Notice will include: nature, affected data and individuals, timing, location, likely impact, containment,
+       contact point. Processor will provide updates [FREQUENCY] and cooperate with investigation and notification.
+   8.3 Processor will preserve logs and evidence for [PERIOD] and provide them on request.
+
+9. Records, audit and regulator access
+   Processor will keep records of processing, make information available and allow audits by the Fiduciary
+   [FREQUENCY] and as required by a regulator ([REGULATORS]). [OPTIONAL: independent audit reports, e.g. [REPORT_TYPE]]
+
+10. Government and legal requests
+    Processor will notify the Fiduciary of any legal demand for the data unless prohibited, challenge overbroad or
+    unlawful demands where reasonable, disclose the minimum necessary and keep a log.
+
+11. Retention and erasure
+    Processor will retain data only for the term and as instructed under [RETENTION_REF].
+    On the Fiduciary's request or termination, Processor will [CHOOSE: return / erase] all personal data
+    including backups according to the documented deletion and expiry schedule [PERIOD_BY_COPY_TYPE], and provide a certificate of erasure. Preserve only records covered by a listed legal retention duty or hold, and prevent reintroduction on restore.
+
+12. Exit and transition
+    Export in [FORMAT] within [PERIOD]; reasonable transition assistance at [CHARGES_REF].
+
+13. Sector flow-down
+    Processor will comply with [SECTOR_REQUIREMENTS, e.g. RBI directions on payment data storage] as set out in [SCHEDULE_REF].
+
+14. Liability, indemnity and insurance
+    [LIABILITY_CAP, EXCLUSIONS FOR DATA PROTECTION BREACHES: [COUNSEL_TO_DRAFT]]
+    Insurance: [COVER_TYPE and AMOUNT].
+
+15. Governing law and disputes
+    [GOVERNING_LAW and FORUM, e.g. Indian law; arbitration seated in [CITY]].
+
+Schedules: A (Processing details), B (Security measures), C (Sub-processors), D (Transfer controls), E (Contacts)

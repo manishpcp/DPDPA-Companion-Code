@@ -1,0 +1,14 @@
+[
+  {
+    "flow_id": "DF-06",
+    "data_subjects": ["customers"],
+    "data_elements": ["chat transcripts", "call recordings", "contact details"],
+    "purpose": "customer support",
+    "processing_ground": "unknown",
+    "systems": ["HelpDeskly", "Amazon S3"],
+    "vendors": ["HelpDeskly"],
+    "storage_region": "unknown",
+    "retention_stated": "unknown",
+    "open_questions": ["Retention period?", "Which region hosts HelpDeskly data?", "Is a processor contract in place?"]
+  }
+]

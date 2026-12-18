@@ -1,0 +1,5 @@
+Section 6 (excerpt, paraphrased for testing): Consent must be free, specific,
+informed, unconditional and unambiguous, given by a clear affirmative action,
+and limited to the personal data necessary for the specified purpose. The
+Data Principal may withdraw consent at any time, and the ease of withdrawal
+should be comparable to the ease of giving consent.

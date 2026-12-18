@@ -1,0 +1,2 @@
+Portfolio annual penalties (INR crore): mean=7.90 p95=45.52 p99=94.86 ES95=75.94
+P(penalties > 25 crore) = 10.29% (tolerance 5.0%) -> within appetite: False

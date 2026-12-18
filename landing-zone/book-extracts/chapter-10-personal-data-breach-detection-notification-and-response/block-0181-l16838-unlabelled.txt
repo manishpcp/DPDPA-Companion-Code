@@ -1,0 +1,9 @@
+Evidence bundle (CloudTrail Lake export, GuardDuty/Macie JSON, Config history)
+   -> G0: redaction script (deterministic) -> redacted_inputs/
+   -> Prompt A: incident timeline            -> drafts/timeline-AI-DRAFT.md
+   -> G1: incident lead verifies every row against evidence (checklist)
+   -> Prompt B: scope and impact summary     -> drafts/scope-AI-DRAFT.md
+   -> Prompt C/D: Data Principal notice and Board report sections
+   -> Prompt E: consistency check (independent call; compares drafts to facts file)
+   -> G2: DPO + Legal edit and approve (two named approvers, recorded in Incident Manager)
+   -> Human submits via portal / email from a human-controlled account

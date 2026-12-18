@@ -1,0 +1,6 @@
+Subject: We received your request [REFERENCE]
+
+Hello [NAME],
+We received your request to [ACCESS / CORRECT / UPDATE / ERASE / NOMINATE] on [DATE]. Your reference is [REFERENCE].
+We aim to respond by [DATE]. To protect your data, we may need to confirm your identity: [VERIFICATION_METHOD].
+Contact: [CONTACT]

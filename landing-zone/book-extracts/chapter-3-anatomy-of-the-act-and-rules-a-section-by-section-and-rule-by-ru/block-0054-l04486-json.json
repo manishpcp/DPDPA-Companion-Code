@@ -1,0 +1,28 @@
+[
+  {
+    "id": "OBL-TMP-001",
+    "title": "Publish contact for privacy questions",
+    "domain": "Rights and Grievance",
+    "source": "Rule 9 (paraphrased test excerpt)",
+    "statement": "Prominently publish the business contact of the DPO or designated person on the website or app.",
+    "binds": "Data Fiduciary",
+    "owner_suggestion": "Legal",
+    "review_frequency_suggestion": "semi-annual",
+    "parameters": [],
+    "confidence": "high",
+    "verify": true
+  },
+  {
+    "id": "OBL-TMP-002",
+    "title": "Include contact in rights responses",
+    "domain": "Rights and Grievance",
+    "source": "Rule 9 (paraphrased test excerpt)",
+    "statement": "Include the same contact information in every response to a Data Principal's rights communication.",
+    "binds": "Data Fiduciary",
+    "owner_suggestion": "Product",
+    "review_frequency_suggestion": "semi-annual",
+    "parameters": [],
+    "confidence": "high",
+    "verify": true
+  }
+]

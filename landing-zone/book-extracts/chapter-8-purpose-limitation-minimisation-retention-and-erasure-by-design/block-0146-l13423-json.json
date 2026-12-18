@@ -1,0 +1,8 @@
+[
+  {"type": "s3", "name": "growth-attribution-export", "region": "ap-south-1",
+   "tags": {"environment": "prod"}, "in_ropa": false},
+  {"type": "dynamodb:table", "name": "carts", "region": "ap-south-1",
+   "tags": {"owner": "commerce-platform", "purpose": "order-fulfilment", "retention_class": "R1"}, "in_ropa": true},
+  {"type": "rds:db", "name": "legacy-reporting", "region": "ap-south-1",
+   "tags": {"environment": "prod", "data_class": "tier3"}, "in_ropa": false}
+]

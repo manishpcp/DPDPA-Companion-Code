@@ -1,0 +1,18 @@
+CM API specification (OpenAPI / PDF / markdown, as supplied by the CM)
+        │
+        ▼
+[1] Sanitise: remove real credentials, real fiduciary IDs, any sample personal data
+        │
+        ▼
+[2] Bedrock (model ID from env) + Guardrail
+      ├─ Prompt A: integration test-case matrix (JSON)
+      └─ Prompt B: withdrawal edge-case review of the spec (JSON)
+        │
+        ▼
+[3] Schema validation of model output; reject if fields are missing
+        │
+        ▼
+[4] Engineer review: delete, edit, add cases; map each case to the harness
+        │
+        ▼
+[5] Harness executes; humans read results; DPO signs off on withdrawal behaviour

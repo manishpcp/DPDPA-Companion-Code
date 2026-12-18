@@ -1,0 +1,5 @@
+modules/dpdpa-tagging/
+  main.tf
+  variables.tf
+  outputs.tf
+  versions.tf

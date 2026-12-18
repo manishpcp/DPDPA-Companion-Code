@@ -1,0 +1,8 @@
+{ "controls": 4,
+  "coverage": { "dpdpa": {"obligations": 3, "mapped": 3, "percent": 100.0}, "...": "..." },
+  "uncovered_obligations": 0,
+  "unverified_obligations": 10 }
+
+control_id,parameter,rule,baseline,driving_regimes,values
+UCL-IR-01,first_external_report_hours,min,6,it_certin,"{""gdpr"": 72, ""it_certin"": 6, ""sg_pdpa"": 72}"
+UCL-LOG-01,minimum_log_retention_days,max,180,it_certin,"{""it_certin"": 180}"

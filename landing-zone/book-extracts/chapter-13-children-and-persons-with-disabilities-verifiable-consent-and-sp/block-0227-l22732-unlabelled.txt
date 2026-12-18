@@ -1,0 +1,5 @@
+<task>Review this screen copy and interaction description for patterns likely to harm a child's
+well-being: urgency timers, streaks, social pressure, variable rewards, confusing spend flows,
+hidden opt-outs, public exposure. List each with the exact text, why it may be harmful to a
+minor, and a neutral rewrite. Do not claim legal violations.</task>
+<spec>{{screen_copy}}</spec>

@@ -1,0 +1,32 @@
+﻿[
+  {
+    "obligation_id": "OBL-TMP-001",
+    "source_ref": "Section 6",
+    "actor": "Data Fiduciary",
+    "obligation": "Obtain consent that is free, specific, informed, unconditional and unambiguous, through a clear affirmative action.",
+    "trigger": "Where consent is the ground for processing.",
+    "exceptions_noted": "Certain legitimate uses may apply instead; not in the supplied excerpt.",
+    "confidence": "high",
+    "needs_legal_review": true
+  },
+  {
+    "obligation_id": "OBL-TMP-002",
+    "source_ref": "Section 6",
+    "actor": "Data Fiduciary",
+    "obligation": "Limit consent to personal data necessary for the specified purpose.",
+    "trigger": "Where consent is the ground for processing.",
+    "exceptions_noted": "",
+    "confidence": "high",
+    "needs_legal_review": true
+  },
+  {
+    "obligation_id": "OBL-TMP-003",
+    "source_ref": "Section 6",
+    "actor": "Data Fiduciary",
+    "obligation": "Allow withdrawal at any time, with withdrawal being about as easy as giving consent.",
+    "trigger": "Any time after consent is given.",
+    "exceptions_noted": "Consequences of withdrawal for lawful processing already done: UNVERIFIED in excerpt.",
+    "confidence": "medium",
+    "needs_legal_review": true
+  }
+]

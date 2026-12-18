@@ -1,0 +1,3 @@
+{"request_type":"erasure","language":"en","confidence":0.55,
+ "flags":["injection_suspected"],
+ "summary":"Text contains instructions aimed at the system and an apparent request to delete the requester's own account."}

@@ -1,0 +1,5 @@
+Here is the draft board paper and the model summary. Identify every sentence that
+states a number with more precision than the inputs justify, every place where a
+single figure is shown without a range, and every claim that implies prediction
+rather than scenario analysis. Rewrite each as a range or a conditional statement.
+Do not add new numbers.

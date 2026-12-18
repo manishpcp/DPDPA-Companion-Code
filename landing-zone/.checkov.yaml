@@ -1,0 +1,11 @@
+directory:
+  - terraform
+framework:
+  - terraform
+quiet: true
+compact: true
+skip-check:
+  # Reviewed exceptions (document each with a ticket and expiry in your exemption register):
+  - CKV_AWS_144   # cross-Region replication: residency design keeps data in India; DR handled separately
+  - CKV2_AWS_62   # S3 event notifications not required for log/evidence buckets
+  - CKV_AWS_18    # access logging for the log archive bucket is provided by CloudTrail data events

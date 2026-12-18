@@ -1,0 +1,8 @@
+[{"title":"The caller on the family tablet",
+ "situation":"A caller says she is the account holder and asks you to read out her brother's recent orders because the family tablet is signed in to his account. She has her own account on her phone.",
+ "question":"What should you do?",
+ "options":["Read the orders; she is family","Verify her own account with the OTP step and offer only her own data, then route a formal request","Hang up and report the caller as fraudulent"],
+ "correct_index":1,
+ "explanation":"A signed-in device is not proof of identity. Share only data belonging to the verified account holder and use the rights workflow.",
+ "policy_ref":"RTS-002 s.4",
+ "common_mistakes":["Treating a shared device as identity","Assuming bad intent without verification"]}]

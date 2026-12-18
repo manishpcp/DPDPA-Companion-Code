@@ -1,0 +1,106 @@
+name: landing-zone
+
+on:
+  pull_request:
+    paths: ["terraform/**", "policy/**", ".github/workflows/**"]
+  push:
+    branches: [main]
+    paths: ["terraform/**", "policy/**"]
+
+permissions:
+  id-token: write      # OIDC to AWS; no long-lived keys
+  contents: read
+  pull-requests: write
+
+env:
+  TF_IN_AUTOMATION: "true"
+  AWS_REGION: ${{ vars.AWS_REGION }}          # for example ap-south-1, set as a repository variable
+
+jobs:
+  static-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "~1.10"
+      - uses: terraform-linters/setup-tflint@v4
+      - name: Format, validate, lint
+        working-directory: terraform
+        run: |
+          terraform fmt -check -recursive
+          terraform init -backend=false -input=false
+          terraform validate
+          tflint --init --config ../.tflint.hcl
+          tflint --recursive --config ../.tflint.hcl
+      - name: Checkov
+        run: |
+          pip install --quiet checkov
+          checkov --config-file .checkov.yaml
+      - uses: open-policy-agent/setup-opa@v2
+      - name: OPA unit tests
+        run: opa test policy/opa -v
+
+  plan:
+    needs: static-checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "~1.10"
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.TF_PLAN_ROLE_ARN }}      # read-only plan role
+          aws-region: ${{ vars.AWS_REGION }}
+      - name: Plan
+        working-directory: terraform
+        run: |
+          terraform init -input=false -backend-config=backend.hcl
+          terraform plan -input=false -out=tfplan -var-file=env/prod.tfvars
+          terraform show -json tfplan > ../plan.json
+      - uses: open-policy-agent/setup-opa@v2
+      - name: Privacy policy gate (blocking)
+        run: |
+          opa eval --format json --input plan.json --data policy/opa 'data.dpdp.terraform.deny' > opa.json
+          jq -r '.result[0].expressions[0].value[]?' opa.json
+          jq -e '(.result[0].expressions[0].value // []) | length == 0' opa.json > /dev/null
+      - name: AI privacy-impact review (advisory, never blocking)
+        if: always()
+        env:
+          BEDROCK_MODEL_ID: ${{ vars.BEDROCK_MODEL_ID }}
+          BEDROCK_GUARDRAIL_ID: ${{ vars.BEDROCK_GUARDRAIL_ID }}
+          BEDROCK_GUARDRAIL_VERSION: ${{ vars.BEDROCK_GUARDRAIL_VERSION }}
+        run: python3 scripts/plan_review.py --plan plan.json --opa opa.json --out review.md
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: plan-and-review
+          path: |
+            terraform/tfplan
+            plan.json
+            opa.json
+            review.md
+
+  apply:
+    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
+    needs: plan
+    runs-on: ubuntu-latest
+    environment: production        # required reviewers: platform lead + privacy engineer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "~1.10"
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan-and-review
+      - uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ vars.TF_APPLY_ROLE_ARN }}
+          aws-region: ${{ vars.AWS_REGION }}
+      - name: Apply the reviewed plan only
+        working-directory: terraform
+        run: |
+          terraform init -input=false -backend-config=backend.hcl
+          terraform apply -input=false tfplan

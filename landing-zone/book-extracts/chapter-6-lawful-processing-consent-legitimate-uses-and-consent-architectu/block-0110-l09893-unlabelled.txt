@@ -1,0 +1,4 @@
+Translate the approved English consent text into [TARGET_LANGUAGE] for a general reader in India.
+Keep the structure and every itemised element. Do not paraphrase obligations.
+Then translate your own output back into English and list any meaning differences.
+Return JSON: {"translation": ..., "back_translation": ..., "differences": []}.

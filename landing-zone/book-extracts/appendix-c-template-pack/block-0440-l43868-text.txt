@@ -1,0 +1,2 @@
+Thank you. [CHILD_ALIAS]'s account is active in restricted mode. You can manage settings at [PARENT_DASHBOARD_LINK].
+Reference: [CONSENT_ID]. Questions: [CONTACT].

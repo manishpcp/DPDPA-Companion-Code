@@ -1,0 +1,4 @@
+Hi! Because you are under 18, we need a parent or guardian to say yes before you can use [SERVICE].
+Ask them to [CHOOSE: open this link / scan this code / enter their phone number below].
+Parent's mobile or email: [INPUT]     [Send request]
+We only use this to contact your parent. [LINK: how we use it]

@@ -1,0 +1,5 @@
+<task>From the Macie summary and bucket inventory, list data categories present, approximate
+counts of Data Principals, and plausible harms to Data Principals per category (scam exposure,
+financial fraud, identity misuse). Mark each harm as "plausible", not "certain". Do not state
+how many were accessed unless the evidence gives it.</task>
+<evidence>{{macie_summary_json_counts_only}}</evidence>

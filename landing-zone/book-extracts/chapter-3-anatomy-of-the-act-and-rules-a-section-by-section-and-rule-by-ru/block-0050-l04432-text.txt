@@ -1,0 +1,6 @@
+Provision: Rule 7 (paraphrased test excerpt). On becoming aware of a personal
+data breach, the Data Fiduciary shall inform each affected Data Principal
+without delay, in a concise, clear and plain manner, describing the breach,
+likely consequences and steps taken. It shall also inform the Board without
+delay and, within a prescribed period, provide detailed information, with
+extension possible on request.

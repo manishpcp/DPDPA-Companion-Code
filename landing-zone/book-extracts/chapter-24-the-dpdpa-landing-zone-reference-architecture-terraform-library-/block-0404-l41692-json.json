@@ -1,0 +1,106 @@
+{
+  "version": "1",
+  "note": "control_id and register_ref use the settled Chapter 3 control-register identifiers.",
+  "controls": [
+    {
+      "control_id": "LZ-LOG-01",
+      "register_ref": "OBL-010",
+      "title": "Organization trail is logging, validated and encrypted",
+      "dpdp_ref": "S8(5); Rule 6 (logs, monitoring)",
+      "collector": "cloudtrail_health",
+      "params": { "require_multi_region": true, "require_org_trail": true }
+    },
+    {
+      "control_id": "LZ-LOG-02",
+      "register_ref": "OBL-015",
+      "title": "Log archive bucket has Object Lock and meets minimum retention",
+      "dpdp_ref": "S8(5); Rule 6 (log retention)",
+      "collector": "s3_object_lock",
+      "params": { "bucket_env": "LOG_BUCKET_NAME", "min_days": 365 }
+    },
+    {
+      "control_id": "LZ-LOG-03",
+      "register_ref": "OBL-013; OBL-015",
+      "title": "CloudWatch log groups meet minimum retention",
+      "dpdp_ref": "S8(5); Rule 6",
+      "collector": "config_rule_compliance",
+      "params": { "rules": ["log-retention", "log-group-encrypted"] }
+    },
+    {
+      "control_id": "LZ-ENC-01",
+      "register_ref": "OBL-011",
+      "title": "Storage is encrypted (S3, RDS, EBS, DynamoDB)",
+      "dpdp_ref": "S8(5); Rule 6 (encryption)",
+      "collector": "config_rule_compliance",
+      "params": { "rules": ["s3-sse-enabled", "rds-storage-encrypted", "ebs-encrypted", "dynamodb-kms"] }
+    },
+    {
+      "control_id": "LZ-ENC-02",
+      "register_ref": "OBL-011",
+      "title": "Customer-managed keys rotate automatically",
+      "dpdp_ref": "S8(5); Rule 6",
+      "collector": "kms_keys",
+      "params": { "require_rotation": true, "india_only": true }
+    },
+    {
+      "control_id": "LZ-RES-01",
+      "register_ref": "OBL-031",
+      "title": "No multi-Region key replicas outside the India regions",
+      "dpdp_ref": "S16; Rule 15; residency policy",
+      "collector": "kms_keys",
+      "params": { "require_rotation": false, "india_only": true }
+    },
+    {
+      "control_id": "LZ-ACC-01",
+      "register_ref": "OBL-012",
+      "title": "No public S3 buckets or databases; no root access keys; root MFA on",
+      "dpdp_ref": "S8(5); Rule 6 (access control)",
+      "collector": "config_rule_compliance",
+      "params": { "rules": ["s3-public-access-prohibited", "rds-not-public", "root-mfa", "root-no-access-keys"] }
+    },
+    {
+      "control_id": "LZ-TAG-01",
+      "register_ref": "OBL-010",
+      "title": "Data stores carry the mandatory tags (Chapter 2 standard)",
+      "dpdp_ref": "S8(4); accountability",
+      "collector": "config_rule_compliance",
+      "params": { "rules": ["required-tags"] }
+    },
+    {
+      "control_id": "LZ-MON-01",
+      "register_ref": "OBL-013",
+      "title": "No unresolved CRITICAL Security Hub findings",
+      "dpdp_ref": "S8(5); Rule 6 (monitoring)",
+      "collector": "securityhub_findings",
+      "params": { "severities": ["CRITICAL"], "max_open": 0 }
+    },
+    {
+      "control_id": "LZ-MON-02",
+      "register_ref": "OBL-013",
+      "title": "HIGH Security Hub findings within tolerance",
+      "dpdp_ref": "S8(5); Rule 6 (monitoring)",
+      "collector": "securityhub_findings",
+      "params": { "severities": ["HIGH"], "max_open": 10 }
+    },
+    {
+      "control_id": "LZ-DISC-01",
+      "register_ref": "OBL-010; OBL-013",
+      "title": "Macie enabled; unresolved HIGH sensitive-data findings within tolerance",
+      "dpdp_ref": "S8(5); data discovery",
+      "collector": "macie_findings",
+      "params": { "max_open_high": 0 }
+    },
+    {
+      "control_id": "LZ-TRK-01",
+      "register_ref": "OBL-013",
+      "title": "No tampering with logging in the last 30 days (CloudTrail Lake, if used)",
+      "dpdp_ref": "S8(5); Rule 6",
+      "collector": "cloudtrail_lake_query",
+      "params": {
+        "days": 30,
+        "sql_template": "SELECT COUNT(*) AS n FROM {eds} WHERE eventName IN ('StopLogging','DeleteTrail','UpdateTrail','PutEventSelectors') AND eventTime > '{since}'",
+        "max_count": 0
+      }
+    }
+  ]
+}

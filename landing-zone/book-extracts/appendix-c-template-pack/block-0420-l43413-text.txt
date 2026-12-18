@@ -1,0 +1,21 @@
+Reference: [INCIDENT_ID]   Report date and time: [DATE] [TIME]   Prior intimation sent: [DATE] [TIME]
+
+1. Updated facts
+Timeline of events: [TIMELINE_TABLE]
+Circumstances and cause (root cause, if known): [DESCRIPTION]
+Number and categories of affected Data Principals: [DETAILS]
+Personal data involved: [DATA_ITEMS]   Any evidence of misuse: [YES / NO / UNKNOWN]
+
+2. Person responsible (findings, if any)
+[DESCRIPTION OF WHO CAUSED THE BREACH, IF IDENTIFIED, e.g. external actor, insider, processor]
+
+3. Mitigation and remedial measures
+Taken: [LIST]    Planned: [LIST WITH DATES]    Safeguards added to prevent recurrence: [LIST]
+
+4. Notifications made
+Data Principals: [DATE, METHOD, TEXT_REF]   CERT-In: [DATE, REF]   Sector regulator: [REGULATOR, DATE, REF]   Law enforcement: [OPTIONAL]
+
+5. Status and open items
+[OPEN_ITEMS]    Next update expected: [DATE]
+
+Signed: [NAME], [TITLE]

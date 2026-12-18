@@ -1,0 +1,9 @@
+Weakest assumptions
+1. OBL-SEC incident_rate_per_year (1.5), evidence_grade low. Replace with 24 months of
+   Security Hub HIGH/CRITICAL failed-finding transitions and post-incident reviews.
+2. p_board_action_given_event across OBL-SEC and OBL-BRN. No enforcement history exists;
+   consider a wide prior and update when orders are published.
+...
+Missing scenarios
+- Single vendor compromise affecting multiple obligations at once (security, breach
+  intimation, processor accountability) - the independence assumption understates this.

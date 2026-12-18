@@ -1,0 +1,17 @@
+[
+  {"name": "growth-attribution-export", "type": "s3", "classification": "ORPHAN_CANDIDATE",
+   "reasons": ["Not in RoPA", "No owner or purpose tag", "Name suggests an export to an external party"],
+   "suspected_data_risk": "high",
+   "owner_hunt_questions": ["Which team created this bucket and for what campaign analysis?", "Who receives files from it and under what contract?", "When was it last read or written?"],
+   "recommended_next_step": "quarantine review"},
+  {"name": "legacy-reporting", "type": "rds:db", "classification": "ORPHAN_CANDIDATE",
+   "reasons": ["Not in RoPA", "No owner or purpose tag", "Tagged tier3, which implies contact-level data"],
+   "suspected_data_risk": "medium",
+   "owner_hunt_questions": ["Which reports still read from this database?", "Who owns the schema?", "Is there a backup or snapshot with its own retention?"],
+   "recommended_next_step": "assign owner"},
+  {"name": "carts", "type": "dynamodb:table", "classification": "MAPPED",
+   "reasons": ["In RoPA", "Owner, purpose and retention class present"],
+   "suspected_data_risk": "low",
+   "owner_hunt_questions": ["Is TTL enabled and confirmed against the schedule?"],
+   "recommended_next_step": "confirm business need"}
+]

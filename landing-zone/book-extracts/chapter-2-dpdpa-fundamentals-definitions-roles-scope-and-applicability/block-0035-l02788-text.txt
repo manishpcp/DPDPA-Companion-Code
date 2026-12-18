@@ -1,0 +1,7 @@
+Activity ID: {activity_id}
+Organisation: {org_name}
+Activity description: {description}
+Data Principal category: {principal}
+Data classes: {data_classes}
+Counterparties and what they do: {counterparties}
+Relevant contract clauses (verbatim excerpts, no personal data): {clauses}

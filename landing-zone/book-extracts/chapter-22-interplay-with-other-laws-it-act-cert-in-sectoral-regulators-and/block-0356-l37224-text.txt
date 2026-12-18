@@ -1,0 +1,21 @@
+CONTROL
+id: UCL-IR-01
+objective: Detect, triage, clock and notify security incidents and personal data breaches from one workflow.
+procedure: {control_procedure}
+evidence: {control_evidence}
+
+REGIME EXCERPTS (verbatim, human-selected, with version/date)
+=== it_certin | CERT-In Directions, 28 Apr 2022 | retrieved {date} ===
+{excerpt_it_certin}
+=== gdpr | Regulation (EU) 2016/679, Arts 33-34 | retrieved {date} ===
+{excerpt_gdpr}
+=== sg_pdpa | PDPA 2012 (2020 rev. ed.), Part 6A | retrieved {date} ===
+{excerpt_sg_pdpa}
+
+allowed_framework_ids:
+iso27001_2022: [5.24, 5.25, 5.26, 5.27, 5.28]
+soc2: [CC7.3, CC7.4, P6.6]
+nist_csf_2: [RS.MA, RS.AN, RS.CO, DE.AE]
+
+Task: for each regime, state which obligations in the excerpt this control helps satisfy,
+whether coverage is full or partial, what is missing, and whether a regime-specific overlay is needed.

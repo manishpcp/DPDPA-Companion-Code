@@ -1,0 +1,14 @@
+Draft an engineering ticket from the validated mapping below. Do not invent resources, accounts, commands that change state, or deadlines.
+Return JSON only:
+{"title":"", "summary":"", "acceptance_criteria":[], "owner_role":"", "target_sla_days":0,
+ "verification_steps":[], "change_risk":"", "rollback_note":""}
+Rules:
+- target_sla_days must follow SLA_POLICY for the finding's severity.
+- verification_steps must be read-only checks (describe, list, get). Do not include commands that create, modify or delete resources.
+- change_risk must name what could break (for example a vendor integration relying on the setting).
+- Add "Requires human review before execution" to rollback_note.
+
+SLA_POLICY: {"CRITICAL":3,"HIGH":14,"MEDIUM":45,"LOW":90}
+
+VALIDATED_MAPPING:
+{MAPPING_JSON}

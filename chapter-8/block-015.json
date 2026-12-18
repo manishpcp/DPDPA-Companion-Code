@@ -1,0 +1,21 @@
+﻿{
+  "purpose": "Handling customer support requests",
+  "retention_class": "R1",
+  "candidates": [
+    {"period": "12 months after ticket closure", "trigger": "ticket_closed_at",
+     "basis_type": "purpose_served", "pack_ids": [],
+     "rationale": "Covers follow-up contacts and quality review for the stated purpose.",
+     "tradeoff": "Shorter than grievance record duration if L-014 applies to these records."},
+    {"period": "per L-014 after closure, for grievance-type tickets only", "trigger": "ticket_closed_at",
+     "basis_type": "legal_retention", "pack_ids": ["L-014"],
+     "rationale": "Pack excerpt appears to require keeping grievance records for a stated period.",
+     "tradeoff": "Applies only if Legal confirms these tickets are grievance records; consider separating them."}
+  ],
+  "no_legal_basis_found_in_pack": false,
+  "conflicts": ["Free-text chat transcripts exceed what a grievance record may need; consider keeping a minimal record and deleting transcripts earlier."],
+  "residual_copy_considerations": ["S3 exports and relational backups carry the same transcripts; confirm both follow the same clock."],
+  "open_questions_for_legal": ["Do all support tickets count as grievance records, or only escalations?", "Does L-021 justify keeping transaction-linked tickets beyond the grievance period?"],
+  "open_questions_for_owner": ["Do agents still need transcripts after resolution, or only the summary?"],
+  "status": "PROPOSAL_ONLY",
+  "confidence": "medium"
+}

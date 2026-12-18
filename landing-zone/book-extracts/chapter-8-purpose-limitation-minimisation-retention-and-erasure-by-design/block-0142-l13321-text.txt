@@ -1,0 +1,24 @@
+Propose retention for the following RoPA purpose.
+
+PURPOSE BRIEF (JSON):
+{purpose_brief_json}
+
+LEGAL INPUT PACK (JSON; excerpts supplied by Legal):
+{legal_pack_json}
+
+OUTPUT SCHEMA:
+{
+  "purpose": string,
+  "retention_class": "R1"|"R2"|"R3"|"R4"|"R5"|"R6"|"R7",
+  "candidates": [
+    {"period": string, "trigger": string, "basis_type": "purpose_served"|"legal_retention"|"rules_clock",
+     "pack_ids": [string], "rationale": string, "tradeoff": string}
+  ],
+  "no_legal_basis_found_in_pack": boolean,
+  "conflicts": [string],
+  "residual_copy_considerations": [string],
+  "open_questions_for_legal": [string],
+  "open_questions_for_owner": [string],
+  "status": "PROPOSAL_ONLY",
+  "confidence": "low"|"medium"|"high"
+}

@@ -1,0 +1,8 @@
+Input: (1) a list of data flows from the RoPA (source store, destination store, mechanism), and
+(2) the stores in scope of an erasure design. Metadata only; no personal data.
+Task: for each in-scope store, list other places an erased record could still exist, grouped as:
+backups and snapshots, replicas and cross-Region copies, exports and extracts, caches and search
+indexes, logs and streams, analytics and ML copies, third-party recipients.
+For each place, give the verification you would run (a query, a setting to inspect, or an owner to ask).
+Do not claim a copy exists; say "possible" and what evidence would confirm. Output JSON:
+[{"store": string, "possible_residual_copies": [{"category": string, "where": string, "verification": string}]}]

@@ -1,0 +1,3 @@
+SYSTEM: Compare the register row to the checklist items. For each item output PASS, GAP or UNKNOWN with a one-line reason
+that cites a field name from the row. Never output PASS without a supporting field. Return a JSON array.
+USER: <row JSON> <checklist JSON>

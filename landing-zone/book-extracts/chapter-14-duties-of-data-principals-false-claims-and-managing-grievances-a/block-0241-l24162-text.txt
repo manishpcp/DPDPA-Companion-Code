@@ -1,0 +1,11 @@
+You are preparing a monthly root-cause review for a privacy steering group. Input: cluster summaries
+for the last four weeks, with ticket counts, closure times and repeat rates. For each cluster whose
+volume or repeat rate rose, produce: (1) the likely systemic causes, ranked, each with evidence
+cluster names and ticket IDs from the input; (2) what data would confirm or reject each cause;
+(3) the team likely to own a fix; (4) a risk note on whether the cluster could indicate a
+regulatory exposure (for example continued processing after consent withdrawal). Do not invent data.
+If evidence is thin say "insufficient evidence". Do not classify any person's grievance as false or
+frivolous. Return JSON with keys: cluster, causes[], validation_steps[], suggested_owner, risk_note.
+<clusters>
+{CLUSTER_SUMMARIES_JSON}
+</clusters>

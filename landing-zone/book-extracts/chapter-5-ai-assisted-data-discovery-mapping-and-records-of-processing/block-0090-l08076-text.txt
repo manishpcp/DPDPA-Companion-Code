@@ -1,0 +1,22 @@
+Draft a RoPA entry for the following dataset brief.
+
+BRIEF (JSON):
+{brief_json}
+
+OUTPUT SCHEMA (JSON):
+{
+  "activity_name": string,
+  "description": string,
+  "proposed_purposes": [string],
+  "data_subjects_likely": [string],
+  "data_categories": [string],
+  "risk_tier_rationale": string,
+  "lawful_ground_suggestion": {"type": "consent"|"legitimate_use_candidate"|"UNKNOWN", "to_confirm": [string]},
+  "retention_suggestion": {"value": string, "basis": string} ,
+  "recipients_likely": [string],
+  "cross_border_indicators": [string],
+  "children_indicator": {"flag": "none"|"review", "reason": string},
+  "security_observations": [string],
+  "open_questions_for_owner": [string],
+  "confidence": "low"|"medium"|"high"
+}

@@ -1,0 +1,26 @@
+To: Data Protection Board of India, through its applicable published intake channel
+From: [ENTITY_NAME], [DESIGNATION_OF_SIGNATORY]
+Date and time sent: [DATE] [TIME] [TIMEZONE]
+Our reference: [INCIDENT_ID]          CERT-In reference (if any): [CERT_IN_REF]
+
+1. Fiduciary details
+Name: [ENTITY_NAME]   Address: [ADDRESS]   Contact: [NAME], [EMAIL], [PHONE]
+Significant Data Fiduciary: [YES / NO]
+
+2. Description of the breach
+Nature: [CHOOSE: unauthorised access / disclosure / loss / alteration / destruction / loss of access]
+Extent: [NUMBER_OF_DATA_PRINCIPALS or ESTIMATE] affected; [DATA_ITEMS_AFFECTED]
+When it occurred: [DATE/TIME OR RANGE]   When we became aware: [DATE/TIME]
+Where it occurred: [SYSTEM, LOCATION, REGION, THIRD PARTY IF ANY]
+
+3. Likely impact
+[DESCRIPTION OF LIKELY CONSEQUENCES FOR DATA PRINCIPALS]
+
+4. Immediate actions
+Containment: [ACTIONS_TAKEN]   Mitigation: [ACTIONS_TAKEN]
+Data Principals notified: [YES / NO / IN PROGRESS, EXPECTED BY [DATE]]
+
+5. Next update
+We will provide the detailed report by [DATE/TIME], within 72 hours of awareness unless the Board grants a longer period on written request under Rule 7(2)(b).
+
+Signed: [NAME], [TITLE]

@@ -1,0 +1,2 @@
+{"control_id":"S3.1","severity":"HIGH","title":"S3 general purpose buckets should have block public access settings enabled",
+ "resource_type":"AwsS3Bucket","resource_hint":"order-exports-prod","region":"ap-south-1"}

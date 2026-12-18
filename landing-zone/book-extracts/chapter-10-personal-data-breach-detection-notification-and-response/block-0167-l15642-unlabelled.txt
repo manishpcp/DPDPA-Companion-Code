@@ -1,0 +1,12 @@
+Subject: Intimation of personal data breach: [Data Fiduciary legal name], [Reference ID]
+
+1. Data Fiduciary: [legal name], [registration details], [DPO contact]
+2. Date and time we became aware: [UTC / IST], source of awareness: [text]
+3. Nature of breach: [unauthorised access / accidental disclosure / loss of access / ...]
+4. Extent: [data categories], approximate number of Data Principals: [number or "under assessment"]
+5. Timing: [estimated start and end of exposure, or "under investigation"]
+6. Location: [systems / services / geography]
+7. Likely impact: [preliminary]
+8. Immediate actions taken: [containment]
+9. Data Principal intimation status: [planned time / sent]
+10. Next update: detailed report by [date-time, within the prescribed period]

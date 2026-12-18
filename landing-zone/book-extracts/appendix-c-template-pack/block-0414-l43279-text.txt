@@ -1,0 +1,14 @@
+[SCREEN TITLE] Use your [DATA_ITEM] for [PURPOSE]?
+
+[ENTITY_NAME] would like to use your [DATA_ITEM] to [PURPOSE_IN_ONE_SENTENCE].
+This lets us [BENEFIT_TO_USER].
+
+What we will do:  [DATA_USE_DESCRIPTION]
+What we will not do:  [EXCLUSION, e.g. share it with advertisers]
+Kept for:  [RETENTION_PERIOD_OR_RULE]
+
+You can say no and still [WHAT_STILL_WORKS].
+You can change your mind any time in [SETTINGS_PATH].
+
+[BUTTON: I agree to [PURPOSE_SHORT]]     [BUTTON: No, thanks]
+Notice and your rights: [NOTICE_LINK]     Language: [LANGUAGE_PICKER]

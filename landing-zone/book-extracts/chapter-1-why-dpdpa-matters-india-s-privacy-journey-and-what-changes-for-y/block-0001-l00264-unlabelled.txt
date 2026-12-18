@@ -1,0 +1,3 @@
+Legal obligation  ->  Technical control  ->  Evidence
+(what the law       (what you build or     (what you can
+ requires)           configure)             show on demand)

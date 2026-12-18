@@ -1,0 +1,6 @@
+AI-DRAFT: NOT REVIEWED
+| Step | Data | Minor reachable? | Risk type | Evidence | Control | Conf. |
+| Add member | first name, optional birth date | yes: birth date can be under 18 | consent gap | spec line 2 | Gate: store only age_band + turns_18_on; parent verification before activation | high |
+| Birthday push | birth date | yes | targeted advertising / tracking | spec line 3 | Disable for UNDER_18 via kill-switch; adult-only | high |
+| Ad-audience export | favourites | yes | targeted advertising | spec line 4 | Exclude UNKNOWN and UNDER_18; fail closed | high |
+Questions for the DPO: Is any Fourth Schedule class or purpose relied on? [NOT STATED - ask owner]

@@ -1,0 +1,3 @@
+Before we continue, please tell us your date of birth. [DATE_PICKER]
+[Continue]
+(We use this only to decide what we need from you. [LINK: why we ask])

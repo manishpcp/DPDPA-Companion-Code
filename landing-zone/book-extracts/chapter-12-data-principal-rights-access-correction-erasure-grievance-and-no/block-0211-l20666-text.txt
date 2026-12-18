@@ -1,0 +1,7 @@
+Fill the template slots for a privacy-request response. Output JSON only, with keys
+"greeting", "outcome_paragraph", "exclusions_paragraph", "next_steps_paragraph".
+Rules: plain language, language = {lang}; do not include any personal data values,
+legal conclusions, or promises beyond the facts; never mention law-enforcement or
+confidential disclosures; always mention that the person can raise a grievance and
+include the published contact point given in FACTS.
+FACTS (JSON): {facts_json}

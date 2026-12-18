@@ -1,0 +1,7 @@
+Compare the DPA text below with this checklist: location commitment; remote-access limits;
+sub-processor notice and objection; government-access challenge and notification; encryption and
+key control; no secondary use or AI training; breach notification timeline; erasure including
+backups; audit and regulator access; sectoral flow-down (RBI, SEBI, IRDAI, DoT); exit assistance.
+For each item return: present | partial | absent, with a verbatim quote or "none". Do not suggest
+legal conclusions. Output JSON only.
+{dpa_text}

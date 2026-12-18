@@ -1,0 +1,7 @@
+A. Updated nature, extent, timing, location of the breach
+B. Broad facts: events, circumstances, reasons that led to the breach
+C. Mitigation measures implemented or proposed
+D. Findings regarding the person(s) who caused the breach (if identified)
+E. Remedial measures to prevent recurrence, with owners and dates
+F. Report on intimations given to affected Data Principals (channels, dates, counts, failures)
+G. Annexures: timeline, evidence index (hashes), clock register

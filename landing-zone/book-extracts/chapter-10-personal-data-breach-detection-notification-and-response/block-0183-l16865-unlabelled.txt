@@ -1,0 +1,9 @@
+<task>Build a chronological incident timeline as a Markdown table with columns:
+Time (UTC) | Time (IST) | Event | Source file | Confidence (confirmed/likely/unclear).
+Then list "Gaps and contradictions" and "Questions for the incident lead".</task>
+<evidence>
+{{redacted_cloudtrail_rows}}
+{{guardduty_findings_summary}}
+{{config_history_summary}}
+{{manual_notes_from_responders}}
+</evidence>

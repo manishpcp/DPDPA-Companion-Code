@@ -1,0 +1,9 @@
+﻿{
+  "item": "Breach notice within 12 hours",
+  "status": "PARTIAL",
+  "clause_ref": "9.2",
+  "quote": "Processor shall notify Controller of a Personal Data Breach without undue delay.",
+  "qualifiers": ["without undue delay (no fixed period)", "9.5 permits delay at processor's discretion"],
+  "external_references": ["Security Exhibit at URL in Schedule 3"],
+  "notes": "No numeric deadline; delay carve-out in 9.5 weakens the clause."
+}

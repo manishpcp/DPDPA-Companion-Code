@@ -1,0 +1,3 @@
+We need to confirm that you are the child's parent or guardian.
+[CHOOSE_METHOD: reliable age and identity details already held, details voluntarily supplied by the adult, or an authorised virtual token mapped to age and identity details under Rule 10]
+We will only use this to verify you. [LINK: what we keep and for how long]

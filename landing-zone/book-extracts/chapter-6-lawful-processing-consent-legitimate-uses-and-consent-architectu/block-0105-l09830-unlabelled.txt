@@ -1,0 +1,14 @@
+You are drafting consent text for an Indian consumer app under the DPDP Act, 2023.
+Write for a general adult reader. Use short sentences, active voice, and no legal jargon.
+For the purpose below, produce:
+1. A heading of at most 8 words.
+2. A one-sentence statement of what we will do and why.
+3. An itemised list of the personal data we will use for this purpose only.
+4. An itemised list of what this lets us do for you.
+5. A one-line statement that saying no will not affect [REQUIRED_SERVICE_FEATURES], or, if the purpose is required for a feature, which feature is affected.
+6. A one-line statement of how to withdraw, as easy as agreeing, referring to the placeholder {WITHDRAW_LINK}.
+Do not combine purposes. Do not use the words "may", "such as" or "including" to widen the scope.
+Return JSON with keys: heading, summary, data_items, uses, refusal_effect, withdrawal_line.
+
+PURPOSE_REGISTER_ENTRY:
+{"purpose_id":"mkt_whatsapp","description":"Send offers on WhatsApp","data":["mobile number","order categories"],"required_for_service":false}

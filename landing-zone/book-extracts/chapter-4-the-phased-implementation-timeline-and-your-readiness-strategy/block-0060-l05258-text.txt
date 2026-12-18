@@ -1,0 +1,4 @@
+modules/programme-accounts/    # stage 1, management account
+  versions.tf  variables.tf  main.tf  outputs.tf
+modules/programme-evidence/    # stage 2, evidence account
+  versions.tf  variables.tf  main.tf  outputs.tf

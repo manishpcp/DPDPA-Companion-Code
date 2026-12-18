@@ -1,0 +1,9 @@
+Subject: Your data summary [REFERENCE]
+
+Hello [NAME],
+Here is the summary you asked for.
+1. Personal data we process about you: [DATA_ITEM_SUMMARY_OR_ATTACHMENT]
+2. Processing activities and purposes: [PURPOSE_LIST]
+3. Who we have shared your data with: [RECIPIENT_IDENTITIES_OR_CATEGORIES]
+4. [OTHER_INFORMATION_PRESCRIBED_UNDER_SECTION_11_1_C, IF APPLICABLE]
+If something looks wrong, ask for correction at [LINK]. Send grievances to [CONTACT]. After exhausting our grievance process, you may complain to the Data Protection Board of India under section 13(3) using the Board’s published filing instructions.

@@ -1,0 +1,5 @@
+notice-hosting/
+├── versions.tf
+├── variables.tf
+├── main.tf
+└── outputs.tf

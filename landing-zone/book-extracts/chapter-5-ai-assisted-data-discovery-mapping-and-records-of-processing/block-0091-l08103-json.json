@@ -1,0 +1,14 @@
+{
+  "database": "growth_exports",
+  "table": "nightly_attribution_feed",
+  "s3_prefix_class": "export bucket in growth account",
+  "columns": [
+    {"name": "customer_phone", "type": "string"},
+    {"name": "order_ts", "type": "timestamp"},
+    {"name": "basket_value", "type": "double"},
+    {"name": "campaign_code", "type": "string"}
+  ],
+  "macie_detection_counts": {"dpdpa-in-mobile": "high volume", "NAME": 0},
+  "tags": {"owner": "UNASSIGNED", "purpose": "UNASSIGNED"},
+  "risk_tier": 3
+}

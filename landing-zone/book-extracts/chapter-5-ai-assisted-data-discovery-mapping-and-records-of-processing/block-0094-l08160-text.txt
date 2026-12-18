@@ -1,0 +1,6 @@
+Inputs: (1) the text of our public privacy notice (no personal data), (2) a JSON list of
+APPROVED RoPA purposes. Task: list (a) RoPA purposes not clearly described in the notice,
+(b) notice statements with no matching RoPA purpose, (c) wording in the notice that is
+broader or vaguer than the RoPA purpose. Quote at most 12 words from the notice per item.
+Mark every item "for Legal review"; do not conclude that the notice is compliant or non-compliant.
+Output JSON: {"missing_in_notice": [...], "missing_in_ropa": [...], "vague_wording": [...]}.

@@ -1,0 +1,56 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ResidencyReadOnly",
+      "Effect": "Allow",
+      "Action": [
+        "ec2:DescribeRegions",
+        "ec2:DescribeInstances",
+        "ec2:DescribeVpcEndpoints",
+        "s3:ListAllMyBuckets",
+        "s3:GetBucketLocation",
+        "s3:GetReplicationConfiguration",
+        "rds:DescribeDBInstances",
+        "rds:DescribeGlobalClusters",
+        "dynamodb:ListTables",
+        "dynamodb:DescribeTable",
+        "redshift:DescribeClusters",
+        "lambda:ListFunctions",
+        "kms:ListKeys",
+        "kms:DescribeKey",
+        "secretsmanager:ListSecrets",
+        "secretsmanager:DescribeSecret",
+        "ecr:DescribeRegistry",
+        "backup:ListBackupPlans",
+        "backup:GetBackupPlan",
+        "sns:ListSubscriptions",
+        "events:ListApiDestinations",
+        "bedrock:ListInferenceProfiles",
+        "bedrock:GetInferenceProfile",
+        "cloudtrail:DescribeTrails",
+        "cloudtrail:LookupEvents",
+        "macie2:GetMacieSession",
+        "macie2:ListFindings",
+        "logs:DescribeLogGroups"
+      ],
+      "Resource": "*"
+    },
+    {
+      "Sid": "ComplianceReadOnly",
+      "Effect": "Allow",
+      "Action": [
+        "config:DescribeConformancePackStatus",
+        "config:GetConformancePackComplianceSummary",
+        "config:GetConformancePackComplianceDetails",
+        "securityhub:DescribeStandards",
+        "securityhub:GetEnabledStandards",
+        "securityhub:GetFindings",
+        "auditmanager:ListAssessmentFrameworks",
+        "artifact:ListReports",
+        "artifact:GetReportMetadata"
+      ],
+      "Resource": "*"
+    }
+  ]
+}

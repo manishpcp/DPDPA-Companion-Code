@@ -1,0 +1,30 @@
+Subject: Important: a security incident involving your personal data at [ENTITY_NAME]
+
+Hello [NAME],
+
+We are writing to tell you about a security incident that affected some of your personal data.
+
+What happened
+On [DATE] we found that [PLAIN_LANGUAGE_DESCRIPTION]. It happened on or around [DATE_OR_RANGE] in [SYSTEM_OR_LOCATION].
+
+What data was involved
+[DATA_ITEM_LIST]. [CHOOSE: Passwords / payment card details / government IDs were / were not involved.]
+
+What this could mean for you
+[LIKELY_CONSEQUENCES, e.g. phishing attempts using your name and phone number]
+
+What we have done
+[CONTAINMENT_AND_MITIGATION_ACTIONS]. We have told the Data Protection Board of India [AND [OTHER_AUTHORITIES]].
+
+What you can do now
+- [ACTION_1, e.g. change your password at [LINK]]
+- [ACTION_2, e.g. be careful with calls or messages asking for OTPs or payments]
+- [ACTION_3, e.g. check statements and report unusual activity to your bank]
+
+We will never ask for your [PASSWORD / OTP / CARD_PIN]. If in doubt, contact us at the number below.
+
+Who to contact
+[CONTACT_NAME_OR_TITLE], [EMAIL], [PHONE] (available [HOURS]). Reference: [INCIDENT_ID].
+Language options: [LANGUAGES]
+
+We are sorry that this happened. [OPTIONAL: Support we are offering: [SUPPORT_DETAILS]]

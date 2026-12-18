@@ -1,0 +1,14 @@
+[
+  {"activity_id": "PA-007", "name": "Teen-linked family accounts ordering", "role": "fiduciary",
+   "principal": "customer", "data_classes": ["personal_children", "personal_basic"],
+   "vendors": [], "gap": 5, "exposure": 5,
+   "notes": "No age gate. Children's flow needed. Verifiable consent design not started."},
+  {"activity_id": "PA-014", "name": "Product analytics", "role": "fiduciary",
+   "principal": "customer", "data_classes": ["personal_basic", "pseudonymised"],
+   "vendors": ["InsightLoom"], "gap": 4, "exposure": 3,
+   "notes": "Vendor contract allows secondary use. Renewal in March 2027."},
+  {"activity_id": "PA-019", "name": "Rider payouts", "role": "fiduciary",
+   "principal": "rider", "data_classes": ["personal_financial"],
+   "vendors": ["PayRail"], "gap": 3, "exposure": 4,
+   "notes": "Role annex with payment partner pending."}
+]

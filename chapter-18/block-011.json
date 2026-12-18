@@ -1,0 +1,15 @@
+﻿{
+  "findings": [
+    {"type": "remote_access", "description": "Global support engineers can access tenant data.",
+     "countries_or_regions": ["unspecified"], "data_categories": ["tenant data"],
+     "evidence_quote": "Support engineers in our global support centres may access tenant data to resolve tickets.",
+     "confidence": "high"},
+    {"type": "ai_processing", "description": "AI Assistant prompts may be processed in any Region with capacity, via third-party model providers.",
+     "countries_or_regions": ["any"], "data_categories": ["prompts"],
+     "evidence_quote": "may process prompts in any Region where capacity is available.",
+     "confidence": "high"}
+  ],
+  "unknowns": ["Which countries host the global support centres?",
+               "Are the third-party model providers named, and are they sub-processors?",
+               "Is customer content used for model training?"]
+}

@@ -1,0 +1,3 @@
+[ENTITY_NAME]: [CHILD_FIRST_NAME_OR_ALIAS] wants to use [SERVICE]. As a parent or guardian, your consent is needed.
+Review and decide: [SECURE_LINK]   Link valid for [HOURS] hours.
+If you did not expect this, ignore this message.

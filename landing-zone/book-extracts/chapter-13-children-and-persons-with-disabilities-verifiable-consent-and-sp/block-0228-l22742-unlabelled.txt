@@ -1,0 +1,4 @@
+<task>Rewrite the notice below at a Class 8 reading level for a parent, in English and Hindi,
+without removing any listed purpose or the withdrawal instructions. Then list anything in the
+original that is vague, bundled, or inconsistent with the stated purposes.</task>
+<spec>{{draft_parent_notice}}</spec>

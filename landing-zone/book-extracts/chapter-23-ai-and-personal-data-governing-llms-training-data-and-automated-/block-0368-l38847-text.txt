@@ -1,0 +1,10 @@
+SYSTEM: You are a privacy risk triage assistant. Use ONLY the JSON row provided. Do not assume facts not present.
+If a field is missing, output "UNKNOWN" for the dependent assessment. Return ONLY JSON.
+
+USER: {"use_case":"support reply drafting","owner":"support-platform","model_source":"bedrock","region":"ap-south-1",
+"data_sources":["ticket text (redacted)","help-centre articles"],"training_or_finetuning":false,"logs":"metadata only",
+"human_oversight":"agent approves all replies","children_data":"unknown","cross_border":false,"guardrail":"yes"}
+
+Return: {"risk_tier":"low|medium|high|UNKNOWN","purpose_clear":bool|"UNKNOWN","legal_basis_gap":string|null,
+"training_on_personal_data":bool|"UNKNOWN","erasure_path":"documented|missing|UNKNOWN","residency_concern":string|null,
+"open_questions":[string],"recommended_next_step":string}

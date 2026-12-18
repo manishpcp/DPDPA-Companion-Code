@@ -1,0 +1,3 @@
+Subject: Your data has been erased [REFERENCE]
+We have erased your [DATA_ITEM_LIST] from [SYSTEMS] on [DATE] and instructed [PROCESSOR_CATEGORY] to do the same.
+We are keeping [RECORDS_AND_APPLICABLE_LEGAL_CITATION] until [DATE] as required by law. We will limit use to that purpose and erase the records when the requirement ends.

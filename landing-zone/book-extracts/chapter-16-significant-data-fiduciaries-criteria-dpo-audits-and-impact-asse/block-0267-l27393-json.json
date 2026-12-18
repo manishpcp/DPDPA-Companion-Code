@@ -1,0 +1,22 @@
+{
+  "status": "DRAFT_AI_PREFILL",
+  "system_name": {"value": "Reco-service", "source_quote": "Reco-service ranks products on the home screen", "gap_note": ""},
+  "personal_data_categories": [
+    {"value": "Order history", "source_quote": "order history, 90-day browse events", "gap_note": ""},
+    {"value": "Browse events", "source_quote": "90-day browse events", "gap_note": ""},
+    {"value": "Delivery pincode", "source_quote": "delivery pincode", "gap_note": ""}
+  ],
+  "inferred_or_sensitive_data": [
+    {"value": "Household-size and life-event segments", "source_quote": "inferred household-size and \"life-event\" segments", "gap_note": ""}
+  ],
+  "processors_and_regions": [
+    {"value": "SageMaker endpoints, ap-south-1", "source_quote": "served from SageMaker endpoints in ap-south-1", "gap_note": "Sub-processors and any cross-region replication not stated"}
+  ],
+  "retention": {"value": "NEEDS_HUMAN", "source_quote": "no TTL is configured", "gap_note": "No retention period defined for segment history"},
+  "automated_decision_making": {"value": "NEEDS_HUMAN", "source_quote": "ranks products on the home screen", "gap_note": "Effect on individuals and human review path not described"},
+  "candidate_risks_for_human_scoring": [
+    {"description": "Indefinite retention of inferred life-event segments", "harm_category": "profiling and sensitive inference", "source_quote": "no TTL is configured", "suggested_mitigation_ideas": ["Define retention aligned to purpose", "Suppress sensitive segments"]},
+    {"description": "Behavioural data of minors may be mixed into shared-profile personalisation", "harm_category": "exposure of minors", "source_quote": "multiple profiles under one login", "suggested_mitigation_ideas": ["Age-signal suppression", "Separate profile-level consent"]}
+  ],
+  "open_questions_for_author": ["Who can see segment assignments?", "Is any data sent outside India?"]
+}

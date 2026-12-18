@@ -1,0 +1,46 @@
+INTERNAL INCIDENT REPORT
+Incident ID: [INCIDENT_ID]   Severity: [CRITICAL / HIGH / MEDIUM / LOW]   Status: [OPEN / CONTAINED / CLOSED]
+Reported by: [NAME, TEAM]   Incident commander: [NAME]   Privacy lead: [NAME]   Legal: [NAME]
+
+1. Detection
+   Detected on: [DATE/TIME]   How detected: [ALERT / EMPLOYEE / CUSTOMER / VENDOR / AUTHORITY]
+   Time we became aware of the personal data breach: [DATE/TIME]   (Rule 7). Record separately when you noticed or were informed of an Annexure I cyber incident (CERT-In direction (ii)).
+
+2. Classification
+   Security incident: [YES/NO]   Personal data involved: [YES/NO/UNKNOWN]   Personal data breach (as defined): [YES/NO/UNDER ASSESSMENT]
+   CERT-In reportable type: [YES/NO: TYPE]   Sector regulator trigger: [YES/NO: REGULATOR]   Foreign authority trigger: [YES/NO: AUTHORITY]
+   Children's data involved: [YES/NO]
+
+3. Description
+   What happened: [FACTUAL_SUMMARY]   Systems and data affected: [LIST]
+   Data Principals affected: [NUMBER/ESTIMATE, CATEGORIES]   Data items: [LIST]
+   Cause (known or suspected): [DESCRIPTION]   Third parties involved: [LIST]
+
+4. Timeline
+   | Date/time | Event | Source | Recorded by |
+   | [ ] | [ ] | [ ] | [ ] |
+
+5. Actions
+   Containment: [LIST WITH TIMES]   Eradication and recovery: [LIST]   Evidence preserved: [LOCATIONS, HASHES]
+
+6. Notification decisions and clocks
+   | Recipient | Required? | Deadline | Sent (date/time) | Reference | Approver |
+   | CERT-In | [Y/N] | Six hours from noticing or being informed of a specified incident | [ ] | [ ] | [ ] |
+   | Data Protection Board (initial) | [Y/N] | [without delay] | [ ] | [ ] | [ ] |
+   | Data Protection Board (detailed) | [Y/N] | 72 hours from awareness, or a longer period allowed by the Board on written request | [ ] | [ ] | [ ] |
+   | Data Principals | [Y/N] | [without delay] | [ ] | [ ] | [ ] |
+   | Sector regulator | [Y/N] | [PER_REGULATOR] | [ ] | [ ] | [ ] |
+   | Foreign authority | [Y/N] | [PER_REGIME] | [ ] | [ ] | [ ] |
+   | Customers / partners (contractual) | [Y/N] | [PER_CONTRACT] | [ ] | [ ] | [ ] |
+   Rationale for any "No": [TEXT]
+
+7. Impact assessment
+   Harm to Data Principals: [DESCRIPTION]   Financial / operational impact: [ESTIMATE]   Regulatory exposure: [NOTES]
+
+8. Root cause and lessons
+   Root cause: [DESCRIPTION]   Contributing factors: [LIST]
+   Corrective actions: | [ACTION] | [OWNER] | [DUE] | [STATUS] |
+   Control gaps to feed into the risk register: [LIST]
+
+9. Sign-off
+   Incident commander [NAME, DATE]   Privacy lead [NAME, DATE]   CISO [NAME, DATE]   Legal [NAME, DATE]

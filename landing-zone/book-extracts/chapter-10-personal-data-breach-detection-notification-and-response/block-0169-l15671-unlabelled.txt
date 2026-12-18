@@ -1,0 +1,10 @@
+Subject: Important: a security incident involving your [KiranaKart] account information
+
+What happened: On [date], we found that [plain description]. This may have allowed
+unauthorised access to [data types] between [start] and [end / "until we fixed it on date"].
+What this could mean for you: [e.g. misuse of phone number for scams; payout details
+should be checked].
+What we have done: [fixed the issue; informed the Data Protection Board; ...].
+What you can do: [steps: be careful with calls or SMS asking for OTP or bank details;
+check your payout account; contact your bank if needed].
+Contact: [name / role], [phone], [email], available [hours]. We will update you at [channel] by [date].

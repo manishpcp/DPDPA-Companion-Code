@@ -1,0 +1,18 @@
+Subject: Your consent for [PURPOSE] has been withdrawn
+
+Hello [NAME],
+
+We have recorded your request on [DATE] at [TIME] [TIMEZONE]. [ENTITY_NAME] will stop using your [DATA_ITEM] for [PURPOSE].
+
+What happens next
+- Processing for [PURPOSE] stops [IMMEDIATELY / BY [DATE]].
+- We will erase your [DATA_ITEM] by [ERASURE_DATE] except for [RECORDS_AND_RETENTION_PERIOD] that we must keep under [APPLICABLE_LEGAL_CITATION].
+- We have asked [PROCESSOR_CATEGORY] to stop and erase as well.
+- Things already done before withdrawal are not affected.
+
+What this means for you
+[CONSEQUENCES, e.g. you will no longer receive personalised offers. Your account and orders are not affected.]
+
+Changed your mind? You can give consent again at [SETTINGS_PATH].
+Questions: [CONTACT_NAME_OR_TITLE], [EMAIL], [PHONE].
+Reference: [REQUEST_ID]

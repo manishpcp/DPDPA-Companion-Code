@@ -1,0 +1,29 @@
+{
+  "candidate_provisions": [
+    {
+      "provision": "Section 17(1)(c)",
+      "verdict": "NEEDS_COUNSEL",
+      "supporting_facts": ["A specific investigation with named accounts is described"],
+      "contradicting_facts": ["Indefinite retention for model improvement is not tied to an investigation"],
+      "missing_facts": ["Which offence or contravention of law is suspected", "Whether the rider is an employee"],
+      "excerpt_ids_used": ["S17-1-c"]
+    },
+    {
+      "provision": "Section 7(i)",
+      "verdict": "NEEDS_COUNSEL",
+      "supporting_facts": ["Employee involved; employer loss is alleged"],
+      "contradicting_facts": ["Rider's employee status is not established"],
+      "missing_facts": ["Contract terms with the rider"],
+      "excerpt_ids_used": ["S7-i"]
+    }
+  ],
+  "retained_obligations": ["Section 8(1)", "Section 8(5) reasonable security safeguards"],
+  "suggested_scope_limits": [
+    "Limit to case-linked accounts and the investigation period",
+    "Do not retain rider location beyond case closure under this basis"
+  ],
+  "questions_for_counsel": [
+    "Does a breach of platform terms alone count as a contravention of law for 17(1)(c)?"
+  ],
+  "disclaimer": "Hypotheses for counsel; not legal advice."
+}

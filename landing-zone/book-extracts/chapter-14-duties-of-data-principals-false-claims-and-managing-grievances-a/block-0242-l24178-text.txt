@@ -1,0 +1,8 @@
+Summarise, for a human reviewer, the observable signals on this rights request. Input contains
+the anomaly-score reasons and the request metadata (no free text of other customers). Output:
+(1) the signals in neutral language; (2) the benign explanations that could produce the same
+signals (shared network, travel, a family member helping, assistive technology); (3) what extra
+verification would resolve the doubt. Do not recommend rejecting the request.
+<signals>
+{SCORER_REASONS_AND_METADATA}
+</signals>

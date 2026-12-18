@@ -1,0 +1,18 @@
+Q1  Is personal data involved?            (any data about an identifiable individual)
+     NO  -> security incident only; assess CERT-In; stop DPDPA track.
+     YES -> Q2
+Q2  Is it digital (or digitised) personal data within the Act's scope?  (s.3)
+     NO  -> outside DPDPA; consider other regimes; stop DPDPA track.
+     YES -> Q3
+Q3  Has confidentiality, integrity or availability been compromised through:
+    unauthorised processing / accidental disclosure / acquisition / sharing /
+    use / alteration / destruction / loss of access?
+     NO  -> near-miss; log, learn, no notification.
+     UNCERTAIN -> treat as YES while investigating; clocks run.
+     YES -> Q4
+Q4  Is any exemption clearly applicable to the s.8(6) duty?    (s.17)
+     YES -> document reasoning with counsel; consider other regimes.
+     NO  -> NOTIFIABLE to Board and each affected Data Principal.
+Q5  (in parallel, always) Other clocks:
+     CERT-In reportable incident? RBI/SEBI/IRDAI regulated? GDPR in scope?
+     Contract / partner / insurer notices triggered?

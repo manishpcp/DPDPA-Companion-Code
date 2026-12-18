@@ -1,0 +1,15 @@
+dpdpa-landing-zone/
+├── scripts/bootstrap.sh
+├── scripts/plan_review.py
+├── policy/opa/privacy.rego (+ privacy_test.rego)
+├── .github/workflows/terraform.yml, drift.yml
+├── .tflint.hcl, .checkov.yaml
+└── terraform/
+    ├── versions.tf, providers.tf, variables.tf, main.tf, outputs.tf
+    ├── env/prod.tfvars.example
+    └── modules/
+        ├── scp-guardrails/      (main, variables, outputs)
+        ├── log-archive/         (main, variables, outputs)
+        ├── org-trail/           (main, variables, outputs)
+        ├── security-baseline/   (main, variables, outputs)
+        └── evidence-collector/  (main, variables, outputs, src/evidence_collector.py, src/controls.json)

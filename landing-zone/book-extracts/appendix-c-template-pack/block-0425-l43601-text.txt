@@ -1,0 +1,5 @@
+Subject: We will erase your [ACCOUNT / DATA] on [DATE] unless you act
+
+Our records show your last relevant interaction or exercise of rights for [PURPOSE] was [DATE]. Under our retention schedule and Rule 8(2), we will erase your
+[DATA_ITEMS] on [DATE] unless you log in, contact us for [PURPOSE], or exercise your rights about this processing before then.
+Keep my data: [LINK]     Questions: [CONTACT]

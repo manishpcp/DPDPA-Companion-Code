@@ -1,0 +1,6 @@
+Translate the {SOURCE_LANGUAGE} notice JSON values below into plain English as literally as possible.
+Do not improve, smooth or correct the meaning. If a phrase is ambiguous, keep the ambiguity and add the alternative reading in square brackets.
+Keep the JSON structure and list lengths. Return JSON only.
+
+NOTICE:
+{TRANSLATED_JSON}

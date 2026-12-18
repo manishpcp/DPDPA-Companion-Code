@@ -1,0 +1,11 @@
+Review the consent text and purpose entry below against these checks.
+For each check, answer PASS, FAIL or UNSURE and quote the exact words that triggered your answer.
+Checks:
+1. Bundling: does the text ask for more than one purpose or more than one channel?
+2. Vague scope: words such as "may", "etc.", "and other purposes", "partners", "improve our services" without an itemised list.
+3. Missing elements: itemised data, itemised uses, how to withdraw, how to complain to the Data Protection Board, how to reach the contact person.
+4. Dark patterns: pre-selection, emotive refusal wording, unequal button prominence in the described layout, nagging language.
+5. Conditionality: does the text suggest the core service depends on agreeing to an optional purpose?
+6. Language: any sentence longer than 25 words or using legal jargon.
+Return JSON: {"checks":[{"id":1,"result":"","evidence":"","suggested_fix":""}], "overall":"PASS|FAIL"}.
+Do not give legal conclusions. Flag only.

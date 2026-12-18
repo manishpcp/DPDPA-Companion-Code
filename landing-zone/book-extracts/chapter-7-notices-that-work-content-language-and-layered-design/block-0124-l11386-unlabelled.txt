@@ -1,0 +1,16 @@
+Translate the notice JSON values below from English into {TARGET_LANGUAGE} for a general reader in India.
+Constraints:
+1. Keep the JSON keys and structure unchanged. Translate string values only.
+2. Preserve the number of items in every list. Never merge, split, add or drop items.
+3. Use the approved glossary terms exactly where the English term appears.
+4. Preserve every obligation and permission: "can" stays a permission, "will" stays a commitment, "must" stays a duty. Do not soften "stop" to "reduce" or "fraud" to "checking".
+5. Keep numbers, dates and named entities (for example "Data Protection Board of India") as given, unless the glossary states a standard form.
+6. Use a polite, neutral register suitable for a customer-facing notice. Do not use slang or code-mixing unless the glossary requires it for a term such as "UPI" or "WhatsApp".
+7. Do not add explanations or commentary.
+Return JSON only.
+
+GLOSSARY:
+{GLOSSARY_JSON}
+
+NOTICE:
+{NOTICE_JSON}

@@ -1,0 +1,10 @@
+Activity ID: PA-014
+Organisation: KiranaKart
+Activity description: Product analytics on app events (screen views, add-to-cart, order
+completion) to improve funnel conversion.
+Data Principal category: customer
+Data classes: personal_basic, pseudonymised
+Counterparties and what they do: InsightLoom (analytics SaaS) receives events through an
+SDK and provides dashboards.
+Relevant contract clauses: "Vendor may use aggregated customer data to improve its
+products, models and industry benchmarks."

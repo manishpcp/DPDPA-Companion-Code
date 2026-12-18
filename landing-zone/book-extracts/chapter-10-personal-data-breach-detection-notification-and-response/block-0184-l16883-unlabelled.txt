@@ -1,0 +1,4 @@
+AI-DRAFT: NOT REVIEWED
+| 2026-12-04 15:20 UTC | 2026-12-04 20:50 IST | Bucket ACL changed by CI role | cloudtrail.csv r14 | confirmed |
+| 2026-12-05 05:12 UTC | 2026-12-05 10:42 IST | 212 anonymous GetObject calls (from 3 masked source IPs) | cloudtrail.csv r88-r299 | confirmed |
+Gaps: Whether objects beyond the 212 were downloaded via another path is [UNKNOWN - confirm].

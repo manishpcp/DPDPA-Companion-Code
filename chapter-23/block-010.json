@@ -1,0 +1,4 @@
+﻿{"risk_tier":"medium","purpose_clear":true,"legal_basis_gap":null,"training_on_personal_data":false,
+ "erasure_path":"UNKNOWN","residency_concern":null,
+ "open_questions":["Is age assurance applied to support users?","How are prompt logs erased on request?"],
+ "recommended_next_step":"Confirm children's-data handling and the log erasure path; schedule DPIA review."}

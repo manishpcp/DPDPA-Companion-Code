@@ -1,0 +1,13 @@
+Document name: {doc_name}
+Our context: customer contact data and order history for an Indian quick-commerce
+and payments app; we require processing and storage in India unless justified.
+
+Identify every statement that indicates data may be stored, processed, or accessed outside India,
+including: hosting Regions, sub-processors and their locations, follow-the-sun support, backups
+and DR, telemetry and analytics, AI/ML features and model providers, use of customer data for
+product improvement or model training, and government-access or disclosure language.
+Also list what the document does NOT say that we would need to know.
+
+--- DOCUMENT START ---
+{doc_text}
+--- DOCUMENT END ---

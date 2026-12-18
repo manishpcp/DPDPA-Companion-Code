@@ -1,0 +1,8 @@
+SYSTEM: Convert redacted workshop notes into data-inventory rows. Output JSON
+array only with fields: flow_id, data_subjects, data_elements, purpose,
+processing_ground ("consent"|"legitimate_use"|"unknown"), systems, vendors,
+storage_region, retention_stated, open_questions. Use "unknown" instead of
+guessing. Never invent systems or vendors.
+
+USER (redacted notes): Support agents use HelpDeskly. Chats and call recordings
+are saved. Recordings are moved to S3 nightly. Nobody knows how long they are kept.

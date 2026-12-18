@@ -1,0 +1,51 @@
+﻿{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "BucketsAndReplication",
+      "Effect": "Allow",
+      "Action": [
+        "s3:CreateBucket", "s3:DeleteBucket", "s3:ListBucket", "s3:GetBucketLocation",
+        "s3:GetBucketVersioning", "s3:PutBucketVersioning",
+        "s3:GetEncryptionConfiguration", "s3:PutEncryptionConfiguration",
+        "s3:GetBucketPublicAccessBlock", "s3:PutBucketPublicAccessBlock",
+        "s3:GetBucketTagging", "s3:PutBucketTagging",
+        "s3:GetReplicationConfiguration", "s3:PutReplicationConfiguration",
+        "s3:GetBucketAcl", "s3:GetBucketCORS", "s3:GetBucketLogging", "s3:GetBucketObjectLockConfiguration",
+        "s3:GetBucketPolicy", "s3:GetBucketRequestPayment", "s3:GetBucketWebsite",
+        "s3:GetAccelerateConfiguration", "s3:GetLifecycleConfiguration", "s3:GetBucketOwnershipControls"
+      ],
+      "Resource": "arn:aws:s3:::<bucket-prefix>-*"
+    },
+    {
+      "Sid": "KeysInApprovedRegions",
+      "Effect": "Allow",
+      "Action": [
+        "kms:CreateKey", "kms:DescribeKey", "kms:EnableKeyRotation", "kms:GetKeyRotationStatus",
+        "kms:GetKeyPolicy", "kms:PutKeyPolicy", "kms:ListResourceTags",
+        "kms:TagResource", "kms:ScheduleKeyDeletion"
+      ],
+      "Resource": "*",
+      "Condition": {
+        "StringEquals": { "aws:RequestedRegion": ["${PRIMARY_REGION}", "${DR_REGION}"] }
+      }
+    },
+    {
+      "Sid": "ReplicationRole",
+      "Effect": "Allow",
+      "Action": [
+        "iam:CreateRole", "iam:DeleteRole", "iam:GetRole", "iam:TagRole", "iam:ListRolePolicies",
+        "iam:PutRolePolicy", "iam:GetRolePolicy", "iam:DeleteRolePolicy",
+        "iam:ListAttachedRolePolicies", "iam:ListInstanceProfilesForRole"
+      ],
+      "Resource": "arn:aws:iam::*:role/<bucket-prefix>-replication"
+    },
+    {
+      "Sid": "PassReplicationRoleToS3",
+      "Effect": "Allow",
+      "Action": "iam:PassRole",
+      "Resource": "arn:aws:iam::*:role/<bucket-prefix>-replication",
+      "Condition": { "StringEquals": { "iam:PassedToService": "s3.amazonaws.com" } }
+    }
+  ]
+}
