@@ -1,7 +1,21 @@
 # DPDPA Companion Code
 
-Companion code, CLI snippets, and Terraform infrastructure-as-code for the
-*DPDPA Compliance Engineering Handbook*.
+Companion code, command-line examples, and Terraform modules for *The DPDPA
+Compliance Engineering Handbook* by Manish Kumar.
+
+## Companion ebook
+
+The first edition (December 2026) covers how to implement India’s Digital
+Personal Data Protection Act and Rules with AWS, Terraform, AI, and continuous
+compliance automation. Its 24 chapters cover data discovery, consent and
+notices, retention and erasure, breach response, Data Principal rights, and an
+AWS reference landing zone. Six appendices include templates, an audit
+questionnaire, and a code and prompt index.
+
+[Get The DPDPA Compliance Engineering Handbook on Gumroad](https://manishpcp.gumroad.com/l/dpdpa-compliance-engineering-handbook)
+
+Use the chapter folders below to find examples as you read, or start with the
+[AWS landing zone guide](landing-zone/README.md) for the Terraform modules.
 
 ## Structure
 
@@ -51,17 +65,20 @@ landing-zone/  Companion Terraform landing-zone modules (AWS)
 
 ## Usage
 
+To reproduce the examples from the December 2026 edition, check out the revision
+used in the ebook.
+
 ```bash
 git clone --branch main https://github.com/manishpcp/DPDPA-Companion-Code.git dpdpa-handbook-code
 cd dpdpa-handbook-code
+git switch --detach 59fe09f7fc42ab7eced61674632186f3193d6fa4
 
 # Example: run chapter 1 readiness probe
 bash chapter-1/block-002.sh
 ```
 
-Use the revision specified in your handbook edition to reproduce its examples. Review
-each script before running it and start in a non-production account. Some examples
-change AWS resources and require write permissions.
+Review each script before running it and start in a non-production account. Some
+examples change AWS resources and require write permissions.
 
 ## License
 
