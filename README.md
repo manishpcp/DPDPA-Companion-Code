@@ -1,85 +1,53 @@
-# DPDPA Companion Code
+# The DPDPA Compliance Engineering Handbook
 
-Companion code, command-line examples, and Terraform modules for *The DPDPA
-Compliance Engineering Handbook* by Manish Kumar.
+**Manish Kumar · First edition · December 2026**
 
-## Companion ebook
+A practical guide to implementing India’s Digital Personal Data Protection Act and Rules with AWS, Terraform, AI, and continuous compliance automation. Follow a personal data workflow from discovery and consent through retention, erasure, and breach response, then see how to collect evidence that the controls are working.
 
-The first edition (December 2026) covers how to implement India’s Digital
-Personal Data Protection Act and Rules with AWS, Terraform, AI, and continuous
-compliance automation. Its 24 chapters cover data discovery, consent and
-notices, retention and erasure, breach response, Data Principal rights, and an
-AWS reference landing zone. Six appendices include templates, an audit
-questionnaire, and a code and prompt index.
+**[Get the ebook on Gumroad](https://manishpcp.gumroad.com/l/dpdpa-compliance-engineering-handbook)** · [Browse chapter examples](#browse-by-chapter) · [Explore the AWS landing zone](landing-zone/README.md)
 
-[Get The DPDPA Compliance Engineering Handbook on Gumroad](https://manishpcp.gumroad.com/l/dpdpa-compliance-engineering-handbook)
+## What you’ll learn
 
-Use the chapter folders below to find examples as you read, or start with the
-[AWS landing zone guide](landing-zone/README.md) for the Terraform modules.
+- **Map personal data and plan implementation.** Assess readiness, inventory personal data with AI-assisted discovery, and document records of processing.
+- **Design privacy workflows.** Build notices and consent flows, and work through data minimisation, retention, erasure, and Data Principal requests.
+- **Build and operate AWS controls.** Establish a security baseline, detect and respond to breaches, and automate evidence collection with a Terraform reference landing zone.
+- **Govern vendors, transfers, and AI.** Assess processors and cross-border transfers, and apply privacy controls to LLMs, training data, and automated decisions.
 
-## Structure
+The handbook includes **24 chapters and six appendices**. The appendices provide an Act and Rules quick reference, comparisons with other privacy regimes, templates, a readiness checklist, an internal audit questionnaire, and a code and prompt index.
 
-```
-chapter-1/   Why DPDPA Matters — CLI readiness probes, Terraform provider skeleton
-chapter-2/   DPDPA Fundamentals — definitions, roles, scope, AWS CLI checks
-chapter-3/   Anatomy of the Act and Rules — section-by-section code and policy snippets
-chapter-4/   Phased Implementation Timeline — readiness checks, gap assessment scripts
-chapter-5/   AI-Assisted Data Discovery, Mapping and RoPA — discovery automation
-chapter-6/   Lawful Processing — consent architecture, legitimate use checks
-chapter-7/   Notices That Work — notice generation and layered design snippets
-chapter-8/   Purpose Limitation, Minimisation, Retention and Erasure — retention scripts
-chapter-9/   Reasonable Security Safeguards — AWS control baseline, Security Hub, Config
-chapter-10/  Personal Data Breach — detection, notification and response playbooks
-chapter-11/  Processors, Vendors and Supply Chain — vendor assessment, contract snippets
-chapter-12/  Data Principal Rights — access, correction, erasure, grievance automation
-chapter-13/  Children and Persons with Disabilities — verifiable consent, age gates
-chapter-14/  Duties of Data Principals — false claims, grievance KPI exports
-chapter-15/  Governance — accountability, point of contact, policies, training
-chapter-16/  Significant Data Fiduciaries — DPO, audits, DPIA, impact assessments
-chapter-17/  Consent Managers — registration, interoperability, integration
-chapter-18/  Cross-Border Transfers and Data Residency — transfer assessments, residency
-chapter-19/  Exemptions, State Processing and Special Cases
-chapter-20/  Data Protection Board — inquiries, undertakings, appeals automation
-chapter-21/  Penalties, Liability and Financial Risk Quantification — penalty calculators
-chapter-22/  Interplay With Other Laws — IT Act, CERT-In, sectoral regulators
-chapter-23/  AI and Personal Data — LLM governance, training data, automated decisions
-chapter-24/  The DPDPA Landing Zone — reference architecture, Terraform library, evidence automation
-landing-zone/  Companion Terraform landing-zone modules (AWS)
-```
+If you work in platform engineering, architecture, or security, start with data discovery, security safeguards, and the landing zone. If you work in privacy, governance, or internal audit, start with applicability, readiness, Data Principal rights, and the appendix templates and checklists.
 
-## File naming
+## Get the code that matches the ebook
 
-- `chapter-N/` — one folder per handbook chapter (24 chapters)
-- `block-NNN.<ext>` — individual code blocks extracted from the handbook, numbered in order of appearance
-- `main.tf`, `versions.tf`, `variables.tf`, `providers.tf`, `outputs.tf` — Terraform module files where present
-
-## Languages
-
-- `bash` / `sh` — AWS CLI and shell scripts
-- `tf` / `hcl` — Terraform infrastructure-as-code
-- `py` — Python automation scripts
-- `json` — IAM policies, event templates, configuration
-- `yml` / `yaml` — Kubernetes, Open Policy Agent, CI/CD
-- `sql` — database queries
-- `rego` — Open Policy Agent policies
-
-## Usage
-
-To reproduce the examples from the December 2026 edition, check out the revision
-used in the ebook.
+Clone the companion repository and check out the revision used in the December 2026 edition. Use Bash on Linux or macOS, or Git Bash or WSL on Windows.
 
 ```bash
 git clone --branch main https://github.com/manishpcp/DPDPA-Companion-Code.git dpdpa-handbook-code
 cd dpdpa-handbook-code
 git switch --detach 59fe09f7fc42ab7eced61674632186f3193d6fa4
+```
 
-# Example: run chapter 1 readiness probe
+For a first example, configure AWS CLI v2 with read access to a sandbox account and run the [Chapter 1 readiness probe](chapter-1/block-002.sh). It checks caller identity, Region opt-in status, and selected AWS security settings.
+
+```bash
 bash chapter-1/block-002.sh
 ```
 
-Review each script before running it and start in a non-production account. Some
-examples change AWS resources and require write permissions.
+Review each example and its chapter instructions before running it. Some scripts change AWS resources. For the Terraform project, start with the prerequisites and local validation commands in the [AWS landing zone guide](landing-zone/README.md).
 
-## License
+## Browse by chapter
 
-Reference material. Not legal advice.
+| Chapters | Topics and examples |
+| --- | --- |
+| [1](chapter-1/) · [2](chapter-2/) · [3](chapter-3/) · [4](chapter-4/) | DPDPA fundamentals, applicability, Act and Rules references, and readiness checks |
+| [5](chapter-5/) · [6](chapter-6/) · [7](chapter-7/) · [8](chapter-8/) | Data discovery, records of processing, consent, notices, retention, and erasure |
+| [9](chapter-9/) · [10](chapter-10/) · [11](chapter-11/) · [12](chapter-12/) | AWS safeguards, breach response, processor assessment, and Data Principal rights |
+| [13](chapter-13/) · [14](chapter-14/) · [15](chapter-15/) · [16](chapter-16/) | Children’s data, verifiable consent, grievances, governance, and Significant Data Fiduciaries |
+| [17](chapter-17/) · [18](chapter-18/) · [19](chapter-19/) · [20](chapter-20/) | Consent Managers, cross-border transfers, exemptions, and the Data Protection Board |
+| [21](chapter-21/) · [22](chapter-22/) · [23](chapter-23/) · [24](chapter-24/) | Penalties, related laws, AI and personal data, and the AWS landing zone |
+
+Chapter folders include numbered code blocks and, where applicable, Terraform modules. For an example from a specific manuscript section or appendix, use the [extracted examples](landing-zone/book-extracts/) and the [source index](landing-zone/book-extracts/manifest.csv), which maps each block to its source heading, line number, and review status.
+
+## Attribution and use
+
+Copyright © 2026 Manish Kumar. The companion material may be used for personal or internal organisational use with source attribution. See the [companion source and attribution notes](landing-zone/README.md#source-and-attribution). Use the examples as engineering reference material and seek qualified legal advice for legal decisions.
